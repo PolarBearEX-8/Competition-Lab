@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 5 รายการจากประกาศผู้จัด (เปิด 3 รายการ และมีกำหนดเปิดอีก 2 รายการ); ไม่แก้ข้อมูลรายการเดิม",
+  "added": [
+    {
+      "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Soccer",
+      "state": "open",
+      "deadline": "2027-01-16",
+      "source": "https://monozukuri.tpa.or.th/robot/index.php?content=forms"
+    },
+    {
+      "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Rescue with microROS",
+      "state": "open",
+      "deadline": "2027-01-16",
+      "source": "https://monozukuri.tpa.or.th/robot/index.php?content=forms"
+    },
+    {
+      "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Rescue Line",
+      "state": "upcoming",
+      "opens": "2027-01-12",
+      "deadline": "2027-03-10",
+      "source": "https://tpa.or.th/robot/files/2027/a-03-2570.pdf"
+    },
+    {
+      "name": "Thailand VEX V5 National Championship 26–27 (High School)",
+      "state": "open",
+      "deadline": "10 ธ.ค. 2569 ตามข้อความผู้จัด; 10 ธ.ค. 23:59 EST ตามระบบ VEX",
+      "source": "https://events.vex.com/it/robot-competitions/vex-robotics-competition/RE-V5RC-26-4339.html"
+    },
+    {
+      "name": "Swift Student Challenge 2027",
+      "state": "upcoming",
+      "opens": "2027-02-08",
+      "deadline": "2027-03-01 14:59 ICT",
+      "source": "https://developer.apple.com/swift-student-challenge/policy/",
+      "eligibility": "https://developer.apple.com/swift-student-challenge/eligibility/"
+    }
+  ],
+  "limitations": [
+    "ไม่ส่งฟอร์มหรือยืนยันที่นั่ง",
+    "อ่านฟอร์ม TPA โดยตรงไม่ได้ จึงใช้ประกาศรับสมัครของผู้จัด",
+    "VEX รอบชิงรับเฉพาะทีมที่ผ่านสนามคัดเลือกในไทย"
+  ]
+}
