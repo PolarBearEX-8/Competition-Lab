@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Bangkok",
-  "summary": "เพิ่ม 5 รายการจากประกาศผู้จัด (เปิด 3 รายการ และมีกำหนดเปิดอีก 2 รายการ); ไม่แก้ข้อมูลรายการเดิม",
+  "summary": "เพิ่ม 15 งานแข่งและ 1 ค่ายในไทย; แบ่งหน้าเว็บเป็นสี่หมวด",
   "added": [
     {
       "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Soccer",
@@ -35,11 +35,119 @@
       "deadline": "2027-03-01 14:59 ICT",
       "source": "https://developer.apple.com/swift-student-challenge/policy/",
       "eligibility": "https://developer.apple.com/swift-student-challenge/eligibility/"
+    },
+    {
+      "name": "Harbour.Space@UTCC AI Competition (HAIC)",
+      "category": "คอม / AI",
+      "registrationState": "open",
+      "officialWebsite": "https://codeleagues.com/haic",
+      "notes": "เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "YRC Coding Contest 2026",
+      "category": "คอม / AI",
+      "registrationState": "open",
+      "officialWebsite": "https://tumport.com/events/320",
+      "notes": "กำหนด 11 ธ.ค. คือปิดรับผลงานรอบแรก; 15 ธ.ค. คือประกาศผลคัดเลือก; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "Robotics Challenge 2027: The World Made of Wonders",
+      "category": "หุ่นยนต์ / วิศวกรรม",
+      "registrationState": "open",
+      "officialWebsite": "https://technopark.kmutnb.ac.th/iwra/th",
+      "notes": "เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "Thailand Science Ideation Contest 2027 (TSIC2027)",
+      "category": "วิทยาศาสตร์ / โครงงาน",
+      "registrationState": "open",
+      "officialWebsite": "https://science.kmutt.ac.th/%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A-tsic2027-%E0%B9%80/",
+      "notes": "วันปิดคือกำหนดสมัครและส่งคลิปรอบแรก; ค่าสมัครรอบชิงประกาศภายหลัง"
+    },
+    {
+      "name": "การแข่งขันตอบปัญหาวิทยาศาสตร์พื้นพิภพ ครั้งที่ 6",
+      "category": "วิทยาศาสตร์ / โครงงาน",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/ku-earth-science-quiz-contest-6/",
+      "notes": "รายละเอียดจากประกาศที่ผู้จัดส่งให้ CampHUB; ยังไม่ยืนยันการเปิดรับของแบบฟอร์ม; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "MedQuiz SUT 2027",
+      "category": "แพทย์ / สุขภาพ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/medquiz-sut-2027/",
+      "notes": "ช่วงสมัครนี้เป็นโควตาอิสระทั่วประเทศ ไม่ใช่โควตา 4 จังหวัด ใช้ประกาศที่ผู้จัดส่งให้ CampHUB; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "AHS Innovation Pitching",
+      "category": "แพทย์ / สุขภาพ",
+      "registrationState": "open",
+      "officialWebsite": "https://med.tu.ac.th/studentaffairs_th/?p=14615",
+      "notes": "ผู้จัดแจ้งประกาศทีมเข้ารอบภายใน 15 ม.ค. 2570; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "LSP Case Competition 2026",
+      "category": "ธุรกิจ / เคส",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/lsp-case-competition-2026/",
+      "notes": "เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "AIHM Business Plan Competition 2027",
+      "category": "ธุรกิจ / เคส",
+      "registrationState": "open",
+      "officialWebsite": "https://www.aihm.ac.th/events/business-plan-competition-2027/",
+      "notes": "12 ก.พ. คือกำหนดส่งวิดีโอรอบแรก; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "C-Bright IELTS School Cup",
+      "category": "ภาษา",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/ielts-school-cup/",
+      "notes": "เป็นการแข่งขัน ไม่ใช่การสอบ IELTS เพื่อรับผลคะแนน ผู้สมัครนอกภาคใต้ไม่เข้าเกณฑ์ประกาศ; เวลาปิดไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "CE Camp Mahidol ครั้งที่ 10",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/ce-camp-mahidol-10/",
+      "notes": "ประกาศจากภาควิชาที่ส่งให้ CampHUB; ผู้จัดไม่ได้ระบุเวลาปิดในหน้าเว็บ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ได้ยืนยันที่ว่าง"
     }
   ],
   "limitations": [
     "ไม่ส่งฟอร์มหรือยืนยันที่นั่ง",
     "อ่านฟอร์ม TPA โดยตรงไม่ได้ จึงใช้ประกาศรับสมัครของผู้จัด",
     "VEX รอบชิงรับเฉพาะทีมที่ผ่านสนามคัดเลือกในไทย"
+  ],
+  "batches": [
+    {
+      "name": "เติมรายการตามหมวด",
+      "added": 10,
+      "groups": [
+        "คอม / AI",
+        "หุ่นยนต์ / วิศวกรรม",
+        "วิทยาศาสตร์ / โครงงาน",
+        "แพทย์ / สุขภาพ",
+        "ธุรกิจ / เคส",
+        "ภาษา"
+      ],
+      "sources": [
+        "https://codeleagues.com/haic",
+        "https://tumport.com/events/320",
+        "https://technopark.kmutnb.ac.th/iwra/th",
+        "https://science.kmutt.ac.th/%E0%B9%80%E0%B8%95%E0%B8%A3%E0%B8%B5%E0%B8%A2%E0%B8%A1%E0%B8%95%E0%B8%B1%E0%B8%A7%E0%B9%83%E0%B8%AB%E0%B9%89%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%A1%E0%B8%81%E0%B8%B1%E0%B8%9A-tsic2027-%E0%B9%80/",
+        "https://www.camphub.in.th/ku-earth-science-quiz-contest-6/",
+        "https://www.camphub.in.th/medquiz-sut-2027/",
+        "https://med.tu.ac.th/studentaffairs_th/?p=14615",
+        "https://www.camphub.in.th/lsp-case-competition-2026/",
+        "https://www.aihm.ac.th/events/business-plan-competition-2027/",
+        "https://www.camphub.in.th/ielts-school-cup/"
+      ],
+      "limitations": [
+        "ไม่ได้ส่งฟอร์มหรือรับรองที่ว่าง",
+        "คงข้อมูลเดิมทั้งหมด และไม่นับ YSC/KUMAC เป็นเปิดรับใหม่ เพราะรอบสมัครผ่านแล้ว",
+        "หมวดในบันทึกเป็นสายเนื้อหา ไม่ใช่สถานะหรือป้าย Type ในฐานข้อมูล"
+      ]
+    }
   ]
 }

@@ -4,13 +4,14 @@ import { stripTypeScriptTypes } from 'node:module';
 import vm from 'node:vm';
 
 const required = 'name organizer type fields open close registrationState gradeLevel description eligible eventDate location team cost prize applyLink officialWebsite discoverySource checked'.split(' ');
-const optional = ['openAt', 'closeAt', 'instagram', 'notes'];
+const optional = ['openAt', 'closeAt', 'instagram', 'notes', 'scope'];
 const key = c => `${c.name.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')}|${c.organizer.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '')}`;
 export function validate(c) {
   if (!c || typeof c !== 'object' || Array.isArray(c)) throw Error('Invalid event');
   for (const field of required) if (typeof c[field] !== 'string' || !c[field].trim() || c[field].length > 5000) throw Error(`Invalid ${field}`);
   for (const field of optional) if (c[field] !== undefined && (typeof c[field] !== 'string' || c[field].length > 5000)) throw Error(`Invalid ${field}`);
   if (Object.keys(c).some(f => ![...required, ...optional].includes(f))) throw Error('Unexpected field');
+  if (c.scope !== undefined && !['domestic', 'international'].includes(c.scope)) throw Error('Invalid scope');
   if (!['open', 'upcoming', 'watch', 'closed'].includes(c.registrationState)) throw Error('Invalid state');
   for (const field of ['applyLink', 'officialWebsite', 'instagram']) if (c[field] && !/^https:\/\//.test(c[field])) throw Error(`Invalid URL: ${field}`);
   for (const field of ['openAt', 'closeAt']) if (c[field] && (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}\+07:00$/.test(c[field]) || !Number.isFinite(Date.parse(c[field])))) throw Error(`Invalid date: ${field}`);

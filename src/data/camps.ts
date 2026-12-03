@@ -5,7 +5,7 @@ export type RegistrationState = 'open' | 'upcoming' | 'watch' | 'closed'
 
 export type Camp = {
   name: string; organizer: string; type: string; fields: string; open: string; close: string
-  openAt?: string; closeAt?: string; registrationState: RegistrationState; gradeLevel: string
+  scope?: 'domestic' | 'international'; openAt?: string; closeAt?: string; registrationState: RegistrationState; gradeLevel: string
   description: string; eligible: string; eventDate: string; location: string; team: string; cost: string; prize: string
   applyLink: string; instagram?: string; officialWebsite: string; discoverySource: string; checked: string; notes?: string
 }
