@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "timezone": "Asia/Bangkok",
-  "summary": "เพิ่ม 15 งานแข่งและ 1 ค่ายในไทย; แบ่งหน้าเว็บเป็นสี่หมวด",
+  "summary": "อัปเดต 3 รอบ: เพิ่ม 54 รายการใหม่ รวมงานแข่งในไทย งานต่างประเทศ และค่ายไทย; ย้าย ToBeIT’70 ไปหมวดปิดแล้ว",
   "added": [
     {
       "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Soccer",
@@ -112,6 +112,307 @@
       "registrationState": "open",
       "officialWebsite": "https://www.camphub.in.th/ce-camp-mahidol-10/",
       "notes": "ประกาศจากภาควิชาที่ส่งให้ CampHUB; ผู้จัดไม่ได้ระบุเวลาปิดในหน้าเว็บ ใช้สิ้นวันไทยเพื่อแสดงผล ไม่ได้ยืนยันที่ว่าง"
+    },
+    {
+      "name": "IEOx Essay Challenge 2026/27",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://tools.ieo-official.org/essaychallenge/",
+      "deadline": "2026-12-16",
+      "notes": "ผู้จัดใช้ 15 ธ.ค. 23:59 UTC"
+    },
+    {
+      "name": "Yale Review of International Studies Essay Prize 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://highschoolessaycomp.org/guidelines",
+      "deadline": "2027-02-01",
+      "notes": "ปิดส่ง 31 ม.ค. 23:59 ET; ต้องลงทะเบียนก่อนส่งและมีผู้รับรองจากโรงเรียน"
+    },
+    {
+      "name": "Brainiacs Robotics Olympiad 2026–27",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.brainiacsolympiad.com/en/olympiads/robotics",
+      "deadline": "2026-12-17",
+      "notes": "17 ธ.ค. คือวันปิดสมัคร Online II; รอบ Online III และ IV ปิด 14 ม.ค. และ 11 ก.พ. ตามลำดับ ตรวจเกณฑ์ประเทศและค่าร่วมก่อนสมัคร; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Thailand International Science Olympiad 2027 (TISO)",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://tiso.iyora.or.id/",
+      "deadline": "2026-12-06",
+      "notes": "6 ธ.ค. คือวันปิดลงทะเบียน; วันชำระเงินเป็น 13 ธ.ค. ไม่ใช่วันปิดสมัคร; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "The Earth Prize 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.theearthprize.org/competition",
+      "deadline": "2027-01-10",
+      "notes": "ปิดลงทะเบียน 10 ม.ค. แยกจากวันปิดส่ง Blueprint 31 ม.ค. 2570; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Blue Ocean Student Entrepreneur Competition 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://blueoceancompetition.org/compete/",
+      "deadline": "2027-02-21",
+      "notes": "ผู้จัดใช้เที่ยงคืนตามเขตเวลาของผู้เข้าแข่ง ควรส่งก่อนสิ้นวันที่ 21 ก.พ. เวลาไทย; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "World of 8 Billion Student Video Contest 2026–27",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.worldof8billion.org/video-contest/faqs/",
+      "deadline": "2027-03-04",
+      "notes": "ผู้จัดใช้ 3 มี.ค. 23:59 ET"
+    },
+    {
+      "name": "The Sidgwick Prize 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.sidgwickprize.com/",
+      "deadline": "2027-07-01",
+      "notes": "กำหนดปกติ 30 มิ.ย. 23:59 BST; มีช่วงส่งช้าเสียค่าธรรมเนียมแยก"
+    },
+    {
+      "name": "Diamond Challenge 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://diamondchallenge.org/competition/",
+      "deadline": "2027-01-15",
+      "notes": "ผู้จัดปิดส่ง 14 ม.ค. 17:00 EST; ทีมต้องเลือกเส้นทาง pitch ตามกติกา"
+    },
+    {
+      "name": "GENIUS Olympiad 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://geniusolympiad.org/",
+      "deadline": "2027-03-01",
+      "notes": "กำหนดสมัครทั่วไป 1 มี.ค. 09:00 US EST; บางประเทศและเส้นทางมีกำหนดต่างกัน"
+    },
+    {
+      "name": "Zero Robotics High School Tournament 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://zerorobotics.mit.edu/tournaments/46/",
+      "deadline": "2026-12-16",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Harvard Crimson Global Essay Competition 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.essaycomp.org/terms-conditions",
+      "deadline": "2027-02-11",
+      "notes": "10 ก.พ. 23:59 GMT คือปิดลงทะเบียน ไม่ใช่วันส่งบทความรอบภูมิภาค"
+    },
+    {
+      "name": "Blue Planet Awareness Contest 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+      "deadline": "2027-06-08",
+      "notes": "ปิดส่ง 7 มิ.ย. 23:59 ET; ผู้สมัครอายุต่ำกว่า 13 ปีต้องมีผู้ปกครองตามกติกา"
+    },
+    {
+      "name": "O’Neill Space Settlement Contest 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://isdc.nss.org/nss-space-settlement-contest/",
+      "deadline": "2027-02-15",
+      "notes": "ผู้จัดระบุเปิดส่งเดือนธันวาคมและปิด 15 ก.พ. ตรวจรายละเอียดของรอบก่อนส่ง; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Canadian Computing Competition (CCC) 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://cemc.uwaterloo.ca/contests/ccc",
+      "deadline": "2027-02-11",
+      "notes": "11 ก.พ. คือเส้นตายสั่งข้อสอบ/ลงทะเบียนสำหรับโรงเรียน ไม่ใช่สมัครเองที่บ้าน; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Pascal, Cayley and Fermat Contests 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://cemc.uwaterloo.ca/contests/pcf",
+      "deadline": "2027-02-02",
+      "notes": "2 ก.พ. เป็นเส้นตายสั่งข้อสอบสำหรับโรงเรียนนอกแคนาดาและอินเดีย; เลือกแข่งได้หนึ่งระดับ; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Euclid Contest 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://cemc.uwaterloo.ca/contests/euclid",
+      "deadline": "2027-03-11",
+      "notes": "11 มี.ค. คือเส้นตายสำหรับโรงเรียนสั่งข้อสอบ ไม่ใช่สมัครเอง; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Global Youth Science Olympiad (GYSO) 2027",
+      "category": "งานแข่งต่างประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.gysolympiad.com/",
+      "deadline": "2027-03-01",
+      "notes": "1 มี.ค. ปิดลงทะเบียนเบื้องต้น; ยืนยันเอกสารและชำระเงินถึง 10 มี.ค.; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Botanical Contest ครั้งที่ 17",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/botanical-contest-17/",
+      "deadline": "2027-01-15",
+      "notes": "อาจปิดก่อนเมื่อเต็ม; ประกาศจากผู้จัดบน CampHUB; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Elemental Hackathon",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/elemental-hackathon/",
+      "deadline": "2026-12-04",
+      "notes": "อาจปิดก่อนเมื่อเต็ม; ตรวจสถานะจากลิงก์ผู้จัดก่อนจ่าย; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "THE GRID Game Design Contest 2026",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/the-grid-game-design-contest-2026-led/",
+      "deadline": "2026-12-03"
+    },
+    {
+      "name": "English Reading Comprehension Mastery Contest December 2026",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/english-reading-comprehension-mastery-contest-december-2026/",
+      "deadline": "2026-12-05",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ประกวดคลิป TikTok รณรงค์แก้ปัญหายาเสพติด ครั้งที่ 16",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/rmutp-tiktok-anti-drug-clip-contest/",
+      "deadline": "2026-12-06",
+      "notes": "6 ธ.ค. เป็นทั้งวันปิดสมัครและส่งผลงาน; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Thaivivat Innovation Camp ครั้งที่ 5: Idea Pitching",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/thaivivat-innovation-camp/",
+      "deadline": "2027-01-31",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "BUILD SOMETHING DIFFERENT HACKATHON",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/build-something-different-hackathon/",
+      "deadline": "2027-01-10",
+      "notes": "10 ม.ค. คือวันปิดสมัครสนามสุดท้ายที่สระบุรี; สนาม Paradise Park ปิด 4 ธ.ค. และฟิวเจอร์พาร์คปิด 13 ธ.ค.; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ประกวดงานเขียนสร้างสรรค์เพื่อสังคม 2569",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+      "deadline": "2026-12-31",
+      "notes": "31 ธ.ค. คือวันปิดส่งผลงาน; ประกาศผล 31 ม.ค. 2570; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "การแข่งขันทักษะรัฐศาสตร์และรัฐประศาสนศาสตร์ ระดับชาติ 2570",
+      "category": "งานแข่งในประเทศ",
+      "registrationState": "open",
+      "officialWebsite": "https://umdc.tsu.ac.th/detail.php?aNum=20261127132925&id_list=488",
+      "deadline": "2027-01-22"
+    },
+    {
+      "name": "ค่ายเยาวชนนักรัฐศาสตร์ จุฬาฯ ครั้งที่ 24",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/young-political-scientist-camp-chula-24/",
+      "deadline": "2026-12-18",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Comcamp ครั้งที่ 25 มหาวิทยาลัยแม่โจ้",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/comcamp25-2/",
+      "deadline": "2026-12-19",
+      "notes": "อาจปิดก่อนเมื่อมีผู้สมัครครบ; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ค่ายสู่ฝันวันเป็นหมอ ครั้งที่ 32 (SUFUN)",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/sufun-32nd/",
+      "deadline": "2026-12-06",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ค่ายปั้นฝันนักสร้างหุ่นยนต์: 3D Print สู่หุ่นยนต์ไต่ราว",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.nstda.or.th/ssh/event/3dprintrobot/",
+      "deadline": "2026-12-04",
+      "notes": "วันปิดรวมทั้งสมัครและชำระค่าลงทะเบียน ไม่รับ ม.ปลายในรุ่นนี้; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ค่ายเยาวชนคนดูดาวเมืองหมอแคน แดนไดโนเสาร์ ปีที่ 3 (KYC#3)",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/kyc3-khon-kaen-astronomy-dinosaur-camp/",
+      "deadline": "2026-12-30"
+    },
+    {
+      "name": "23rd Open Capsule ค่ายเปิดบ้านเภสัชมหิดล",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/mupy-open-capsule-23/",
+      "deadline": "2026-12-10",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "Matsci Youth Camp: Mystery in Wonderland",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/matsci-youth-camp-mystery-in-wonderland/",
+      "deadline": "2026-12-07",
+      "notes": "ผู้จัดอาจปิดก่อนเมื่อเต็ม; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "GISTDA Space Science School 2027: Space Explorer Thailand",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/space-science-school-2027/",
+      "deadline": "2027-02-28",
+      "notes": "ลงเฉพาะแพ็กเกจไทย ไม่รวมแพ็กเกจไทย–สิงคโปร์ อาจปิดก่อนเมื่อเต็ม; เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ค่ายนักรัฐศาสตร์รุ่นเยาว์ (YPSC) ครั้งที่ 20",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/ypsc-20/",
+      "deadline": "2026-12-25",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "ค่ายอยากเป็นหมอสัตว์ ครั้งที่ 22",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/vet-cmu-camp-22/",
+      "deadline": "2026-12-07",
+      "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น"
+    },
+    {
+      "name": "APDI Aviation POV: ค่ายการบินปีที่ 5 ครั้งที่ 1",
+      "category": "ค่ายในประเทศไทย",
+      "registrationState": "open",
+      "officialWebsite": "https://www.camphub.in.th/apdi-camp-5-aviation-pov/",
+      "deadline": "จนกว่าจะเต็ม",
+      "notes": "ปิดเมื่อเต็ม ไม่กำหนดวันปิดแน่นอน; ไม่ได้ยืนยันจำนวนที่นั่ง"
     }
   ],
   "limitations": [
@@ -148,6 +449,70 @@
         "คงข้อมูลเดิมทั้งหมด และไม่นับ YSC/KUMAC เป็นเปิดรับใหม่ เพราะรอบสมัครผ่านแล้ว",
         "หมวดในบันทึกเป็นสายเนื้อหา ไม่ใช่สถานะหรือป้าย Type ในฐานข้อมูล"
       ]
+    },
+    {
+      "name": "ค้นขยายหลายรอบตามหมวด",
+      "counts": {
+        "domestic": 9,
+        "international": 18,
+        "camps": 11
+      },
+      "sources": [
+        "https://tools.ieo-official.org/essaychallenge/",
+        "https://highschoolessaycomp.org/guidelines",
+        "https://www.brainiacsolympiad.com/en/olympiads/robotics",
+        "https://tiso.iyora.or.id/",
+        "https://www.theearthprize.org/competition",
+        "https://blueoceancompetition.org/compete/",
+        "https://www.worldof8billion.org/video-contest/faqs/",
+        "https://www.sidgwickprize.com/",
+        "https://diamondchallenge.org/competition/",
+        "https://geniusolympiad.org/",
+        "https://zerorobotics.mit.edu/tournaments/46/",
+        "https://www.essaycomp.org/terms-conditions",
+        "https://www.essaycomp.org/faq",
+        "https://bowseat.org/programs/blue-planet-awareness-contest/rules-eligibility/",
+        "https://bowseat.org/programs/blue-planet-awareness-contest/faqs/",
+        "https://isdc.nss.org/nss-space-settlement-contest/",
+        "https://cemc.uwaterloo.ca/contests/ccc",
+        "https://cemc.uwaterloo.ca/contests/pcf",
+        "https://cemc.uwaterloo.ca/contests/euclid",
+        "https://www.gysolympiad.com/",
+        "https://www.camphub.in.th/botanical-contest-17/",
+        "https://www.camphub.in.th/elemental-hackathon/",
+        "https://www.camphub.in.th/the-grid-game-design-contest-2026-led/",
+        "https://www.camphub.in.th/english-reading-comprehension-mastery-contest-december-2026/",
+        "https://www.camphub.in.th/rmutp-tiktok-anti-drug-clip-contest/",
+        "https://www.camphub.in.th/thaivivat-innovation-camp/",
+        "https://www.camphub.in.th/build-something-different-hackathon/",
+        "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+        "https://umdc.tsu.ac.th/detail.php?aNum=20261127132925&id_list=488",
+        "https://www.camphub.in.th/young-political-scientist-camp-chula-24/",
+        "https://www.camphub.in.th/comcamp25-2/",
+        "https://www.camphub.in.th/sufun-32nd/",
+        "https://www.nstda.or.th/ssh/event/3dprintrobot/",
+        "https://www.camphub.in.th/kyc3-khon-kaen-astronomy-dinosaur-camp/",
+        "https://www.narit.or.th/th/public-outreach/youth/KYC",
+        "https://www.camphub.in.th/mupy-open-capsule-23/",
+        "https://www.camphub.in.th/matsci-youth-camp-mystery-in-wonderland/",
+        "https://www.camphub.in.th/space-science-school-2027/",
+        "https://www.camphub.in.th/ypsc-20/",
+        "https://www.camphub.in.th/vet-cmu-camp-22/",
+        "https://www.camphub.in.th/apdi-camp-5-aviation-pov/"
+      ],
+      "limitations": [
+        "ค้นแหล่งผู้จัด มหาวิทยาลัย หน่วยงานรัฐ และแหล่งค้นที่เชื่อมประกาศ; ไม่ได้ตรวจทุกเว็บบนอินเทอร์เน็ต",
+        "ตัดรายการซ้ำ ปีเก่า หลักฐานปิดรับแล้ว ประกาศกำกวม และค่ายที่ไม่มีชื่อหรือผู้จัดชัดเจน",
+        "ไม่ได้ส่งแบบฟอร์ม ไม่ได้ยืนยันที่ว่าง; เวลาที่ผู้จัดไม่ระบุไม่ถือเป็นเวลาที่ผู้จัดรับรอง",
+        "ตัดค่ายต่างประเทศออก และลงเฉพาะแพ็กเกจในไทยเมื่อมีทั้งไทยและต่างประเทศ"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "ToBeIT'70@KMITL",
+      "change": "ปิดรับแล้วตั้งแต่ 29 ก.ย. 2569",
+      "source": "https://www.camphub.in.th/tobeit-70-the-greatest-showtime/"
     }
   ]
 }
