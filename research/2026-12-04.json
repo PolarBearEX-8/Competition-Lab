@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-04",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 7 รายการ (ต่างประเทศ 4 งาน, ในประเทศที่เปิด 2 งาน, เพิ่มในคลังปิดรับ 1 งาน); ย้าย The Grid ไปหมวดปิดรับและอ้างต้นทางผู้จัด",
+  "added": [
+    {
+      "name": "AI Game Making @ Bangkok 2026",
+      "state": "open",
+      "deadline": "2026-12-10",
+      "source": "https://www.media.mit.edu/events/game-making/",
+      "verifiedSources": [
+        "https://www.media.mit.edu/events/game-making/"
+      ]
+    },
+    {
+      "name": "AI Game Accelerator @ Bangkok 2026",
+      "state": "open",
+      "deadline": "2026-12-10",
+      "source": "https://www.media.mit.edu/events/game-making/",
+      "verifiedSources": [
+        "https://www.media.mit.edu/events/game-making/"
+      ]
+    },
+    {
+      "name": "Visionaries Pitching @ Bangkok 2026",
+      "state": "closed",
+      "deadline": "2026-11-30",
+      "source": "https://www.media.mit.edu/events/visionaries-pitching/",
+      "verifiedSources": [
+        "https://www.media.mit.edu/events/visionaries-pitching/",
+        "https://www.sit.kmutt.ac.th/ai-robotics-hackathon-and-competitions-2026/"
+      ]
+    },
+    {
+      "name": "YAI Singapore Youth AI Hackathon 2026–27",
+      "state": "open",
+      "deadline": "2027-01-02",
+      "source": "https://yai.sg/how-it-works/",
+      "verifiedSources": [
+        "https://yai.sg/how-it-works/",
+        "https://yai.sg/faq/",
+        "https://yai.sg/register/"
+      ]
+    },
+    {
+      "name": "International AI Startup Challenge 2026–27",
+      "state": "open",
+      "deadline": "2026-12-15",
+      "source": "https://www.joiniasc.org/faq",
+      "verifiedSources": [
+        "https://www.joiniasc.org/faq",
+        "https://www.joiniasc.org/",
+        "https://www.joiniasc.org/register"
+      ]
+    },
+    {
+      "name": "Global Youth Invention and Innovation Fair 2027 (GYIIF)",
+      "state": "open",
+      "deadline": "2026-12-06",
+      "source": "https://api-dashboard.iysa.or.id/media/coreapps/events/guidebooks/gyiif-2027-1793998240316-o.pdf",
+      "verifiedSources": [
+        "https://api-dashboard.iysa.or.id/media/coreapps/events/guidebooks/gyiif-2027-1793998240316-o.pdf",
+        "https://gyiif.or.id/registration/homeregist?jalur=inter",
+        "https://gyiif.or.id/"
+      ]
+    },
+    {
+      "name": "Hack Club Explorables Challenge 2026–27",
+      "state": "upcoming",
+      "deadline": "Unknown",
+      "source": "https://explorables.hackclub.com/",
+      "verifiedSources": [
+        "https://explorables.hackclub.com/",
+        "https://explorables.hackclub.com/educator-guide.pdf"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "THE GRID Game Design Contest 2026",
+      "change": "ปิดรับ 3 ธ.ค. 23:59 น.; ใช้เว็บไซต์ผู้จัดแทนหน้ารวมกิจกรรม",
+      "source": "https://fortalxrarena.com/contest"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "ค่ายปั้นฝันนักสร้างหุ่นยนต์: 3D Print สู่หุ่นยนต์ไต่ราว",
+      "source": "https://www.nstda.or.th/ssh/event/3dprintrobot/",
+      "result": "กำหนดสมัครและจ่ายภายใน 4 ธ.ค. ไม่เปลี่ยน; ป.5–ม.3 เท่านั้น; ไม่เปลี่ยนแถว"
+    }
+  ],
+  "limitations": [
+    "รอบวันศุกร์: วิศวกรรม เกมและ AI รวมถึงวิทยาศาสตร์สุขภาพ; หมุนแหล่งค้น TU Engineering, SIIT, KMUTNB และ KMUTNB Engineering; ไม่พบประกาศใหม่ที่ตรวจสอบได้จากทั้งสี่แหล่ง",
+    "Singhdam Policy Hackathon: เปิดฟอร์มและโพสต์ต้นทางไม่สำเร็จ จึงยังไม่ลง",
+    "ค่ายสุขภาพที่พบซ้ำ/ปิดแล้ว ไม่ได้เพิ่ม; ไม่ยืนยันสถานะการรับคำตอบของ Microsoft Forms หรือเวลาปิดที่ไม่ระบุ"
+  ]
+}
