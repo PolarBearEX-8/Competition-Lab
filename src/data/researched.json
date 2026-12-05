@@ -1535,7 +1535,7 @@
     "checked": "2026-12-04"
   },
   {
-    "type": "Programming Assessment",
+    "type": "Competition / Programming Assessment",
     "scope": "domestic",
     "registrationState": "upcoming",
     "open": "2026-12-17",
@@ -1553,9 +1553,10 @@
     "team": "รายบุคคล",
     "applyLink": "https://compas.cp.eng.chula.ac.th/node/38",
     "officialWebsite": "https://compas.cp.eng.chula.ac.th/",
-    "notes": "ยังไม่เปิดฟอร์ม; ไม่ระบุชั่วโมงเปิดหรือปิด สมัครเมื่อปุ่มฟอร์มแสดง ผู้ได้ Award of Excellence ใช้เป็นคุณสมบัติหนึ่งของ CEDT รอบ Portfolio ตาม TCAS70; เกณฑ์ TCAS71 ยังไม่ประกาศ",
+    "notes": "ยังไม่เปิดฟอร์ม; ไม่ระบุชั่วโมงเปิดหรือปิด สมัครเมื่อปุ่มฟอร์มแสดง ผู้ได้ Award of Excellence ใช้เป็นคุณสมบัติหนึ่งของ CEDT รอบ Portfolio ตาม TCAS70; เกณฑ์ TCAS71 ยังไม่ประกาศ; เว็บใช้สิ้นวันไทยในการจัดสถานะเท่านั้น ไม่ใช่เวลาที่ผู้จัดยืนยัน",
     "discoverySource": "https://compas.cp.eng.chula.ac.th/register/compas-py1",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "closeAt": "2027-01-13T23:59:59+07:00"
   },
   {
     "type": "Competition",
@@ -1576,9 +1577,10 @@
     "team": "รายบุคคล",
     "applyLink": "https://www.teolympiad.com/",
     "officialWebsite": "https://www.teolympiad.com/",
-    "notes": "ทุกสนามสอบออนไซต์และใช้ภาษาอังกฤษ; ไม่ระบุเวลาปิด",
+    "notes": "ทุกสนามสอบออนไซต์และใช้ภาษาอังกฤษ; ไม่ระบุเวลาปิด; เว็บใช้สิ้นวันไทยในการจัดสถานะเท่านั้น ไม่ใช่เวลาที่ผู้จัดยืนยัน",
     "discoverySource": "https://www.teolympiad.com/frequently-asked-questions",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "closeAt": "2027-03-15T23:59:59+07:00"
   },
   {
     "type": "Competition",
@@ -1599,9 +1601,10 @@
     "team": "2 คน",
     "applyLink": "https://docs.google.com/forms/d/e/1FAIpQLSeY57x1wk7xrUR99wn1w0HJc_hmdCH596lL7xeKuPZpttDCqg/viewform",
     "officialWebsite": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/",
-    "notes": "ประกาศที่คณะส่งให้ CampHUB ระบุถึง 10 ธ.ค. หรือเต็ม 90 ทีม; ไม่ระบุเวลาและยืนยันที่ว่างจากแบบฟอร์มไม่ได้",
+    "notes": "ประกาศที่คณะส่งให้ CampHUB ระบุถึง 10 ธ.ค. หรือเต็ม 90 ทีม; ไม่ระบุเวลาและยืนยันที่ว่างจากแบบฟอร์มไม่ได้; เว็บใช้สิ้นวันไทยในการจัดสถานะเท่านั้น ไม่ใช่เวลาที่ผู้จัดยืนยัน",
     "discoverySource": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "closeAt": "2026-12-10T23:59:59+07:00"
   },
   {
     "type": "Competition",
@@ -1622,9 +1625,10 @@
     "team": "รายบุคคล",
     "applyLink": "https://docs.google.com/forms/d/e/1FAIpQLSeitt5h5dMORryUY5tQFNvR8eIAyUlj0d9jDdQQS_jPYhzNvw/viewform",
     "officialWebsite": "https://www.camphub.in.th/young-changemakers-speech-contest-2026/",
-    "notes": "กำหนดที่ประกาศคือวันปิดส่งคลิป; ไม่พบเวลาปิดและยืนยันสถานะฟอร์มไม่ได้",
+    "notes": "กำหนดที่ประกาศคือวันปิดส่งคลิป; ไม่พบเวลาปิดและยืนยันสถานะฟอร์มไม่ได้; เว็บใช้สิ้นวันไทยในการจัดสถานะเท่านั้น ไม่ใช่เวลาที่ผู้จัดยืนยัน",
     "discoverySource": "https://www.camphub.in.th/young-changemakers-speech-contest-2026/",
-    "checked": "2026-12-05"
+    "checked": "2026-12-05",
+    "closeAt": "2026-12-06T23:59:59+07:00"
   },
   {
     "type": "Hackathon",
