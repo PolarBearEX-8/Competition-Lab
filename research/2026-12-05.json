@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 6 รายการ (ในประเทศ 4 รวม COMPAS ที่ยังไม่เปิด, ต่างประเทศ 2) และย้าย 2 รายการไปหมวดปิดรับ",
+  "added": [
+    {
+      "name": "COMPAS-PY1 / CPP1 จุฬาฯ รอบมกราคม 2570",
+      "state": "upcoming",
+      "deadline": "2027-01-13",
+      "source": "https://compas.cp.eng.chula.ac.th/register/compas-py1",
+      "verifiedSources": [
+        "https://compas.cp.eng.chula.ac.th/register/compas-py1",
+        "https://compas.cp.eng.chula.ac.th/register/compas-cpp1",
+        "https://compas.cp.eng.chula.ac.th/node/38",
+        "https://compas.cp.eng.chula.ac.th/node/6"
+      ]
+    },
+    {
+      "name": "Thailand Economics Olympiad 2027 (TEO)",
+      "state": "open",
+      "deadline": "2027-03-15",
+      "source": "https://www.teolympiad.com/frequently-asked-questions",
+      "verifiedSources": [
+        "https://www.teolympiad.com/frequently-asked-questions",
+        "https://www.teolympiad.com/"
+      ]
+    },
+    {
+      "name": "Burapha Medical Science Quiz 2027 (3rd BTMIC)",
+      "state": "open",
+      "deadline": "2026-12-10",
+      "source": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/"
+      ]
+    },
+    {
+      "name": "Young Changemakers Speech Contest 2026",
+      "state": "open",
+      "deadline": "2026-12-06",
+      "source": "https://www.camphub.in.th/young-changemakers-speech-contest-2026/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/young-changemakers-speech-contest-2026/",
+        "https://th.linkedin.com/posts/upstragroup_upstraprep-upstragroup-empowerevolveexcel-activity-7533564122420981760-8yhu"
+      ]
+    },
+    {
+      "name": "Checkpoint 1: Games for Good",
+      "state": "open",
+      "deadline": "Unknown",
+      "source": "https://checkpoint-1.devpost.com/rules",
+      "verifiedSources": [
+        "https://checkpoint-1.devpost.com/rules",
+        "https://checkpoint-1.devpost.com/"
+      ]
+    },
+    {
+      "name": "Games for Change Student Challenge 2026–27",
+      "state": "open",
+      "deadline": "2027-03-30",
+      "source": "https://learn.gamesforchange.org/student-challenge/competition",
+      "verifiedSources": [
+        "https://learn.gamesforchange.org/student-challenge/competition",
+        "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home",
+        "https://learn.gamesforchange.org/student-challenge"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "Elemental Hackathon",
+      "change": "ผู้จัดยืนยันปิดรับ",
+      "source": "https://www.passionseed.org/hackathon/elemental",
+      "verifiedSources": [
+        "https://www.passionseed.org/hackathon/elemental"
+      ]
+    },
+    {
+      "name": "ค่ายปั้นฝันนักสร้างหุ่นยนต์: 3D Print สู่หุ่นยนต์ไต่ราว",
+      "change": "ย้ายเป็นปิดตามกำหนดที่ยืนยันไว้เมื่อ 4 ธ.ค.",
+      "source": "https://www.nstda.or.th/ssh/event/3dprintrobot/",
+      "verifiedSources": [
+        "https://www.nstda.or.th/ssh/event/3dprintrobot/",
+        "https://github.com/PolarBearEX-8/Competition-Lab/blob/main/research/2026-12-04.json"
+      ]
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "Thailand International Science Olympiad 2027 (TISO)",
+      "source": "https://tiso.iyora.or.id/",
+      "result": "ผู้จัดยังระบุปิดสมัคร 6 ธ.ค. และปิดชำระ 13 ธ.ค.; ไม่ยืนยันเวลาปิด"
+    }
+  ],
+  "limitations": [
+    "ค้นหมุนกลุ่ม มข./วิศวะ มข. และ มช./วิศวะ มช. ไม่พบประกาศค่ายใหม่ที่ยืนยันได้; หมวดเสาร์เพิ่มเกมและเศรษฐศาสตร์",
+    "TCIA/Floaino มีประกาศกำหนดและราคา แต่ยังไม่ยืนยันลิงก์สมัครที่ใช้งานได้ จึงยังไม่ลง",
+    "IIC ยังไม่ยืนยันวันสมัคร; OpenCom เป็นงานเปิดบ้าน ไม่ลงเป็นค่าย",
+    "ไม่ยืนยันจำนวนที่ว่างหรือการรับคำตอบของฟอร์ม BTMIC/Young Changemakers; ใช้ประกาศที่ผู้จัดส่งให้สื่อกลาง",
+    "ใช้วันไทยที่ประกาศ โดยไม่ใส่เวลาในกรณีที่ผู้จัดไม่ได้ระบุ"
+  ]
+}
