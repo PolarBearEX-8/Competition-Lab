@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-06",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 6 รายการ: งานไทย 2 งาน ต่างประเทศ 3 งาน ค่ายไทย 1 ค่าย; ย้าย 1 งานไปหมวดปิดรับ",
+  "added": [
+    {
+      "name": "National Science & Technology Game-based Engineering Competition 2026 (NGCth2026)",
+      "state": "open",
+      "deadline": "Unknown",
+      "source": "https://www.camphub.in.th/national-science-technology-game-based-engineering-competition-2026/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/national-science-technology-game-based-engineering-competition-2026/"
+      ]
+    },
+    {
+      "name": "ค่ายแนะแนวการศึกษา จุฬาฯ–อุตรดิตถ์ ครั้งที่ 18",
+      "state": "open",
+      "deadline": "2026-12-11",
+      "source": "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/"
+      ]
+    },
+    {
+      "name": "Thailand Science Drama Competition 2027: Space Exploration",
+      "state": "open",
+      "deadline": "2027-01-28",
+      "source": "https://www.camphub.in.th/thailand-science-drama-competition-2027/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/thailand-science-drama-competition-2027/",
+        "https://www.nsm.or.th/nsm/th/node/56319"
+      ]
+    },
+    {
+      "name": "Youth International Math Olympiad III (YIMO III)",
+      "state": "open",
+      "deadline": "Unknown",
+      "source": "https://www.stemise.org/events/yimo-iii",
+      "verifiedSources": [
+        "https://www.stemise.org/events/yimo-iii",
+        "https://www.yimo-official.org/"
+      ]
+    },
+    {
+      "name": "Rice University EWB Science & Engineering Competition 2027",
+      "state": "open",
+      "deadline": "2027-01-21",
+      "source": "https://pages.algoed.co/rice-ewb/science-engineering-competition",
+      "verifiedSources": [
+        "https://pages.algoed.co/rice-ewb/science-engineering-competition"
+      ]
+    },
+    {
+      "name": "WashU in St. Louis EWB Science & Engineering Competition 2027",
+      "state": "open",
+      "deadline": "2027-01-28",
+      "source": "https://pages.algoed.co/washu-ewb/science-engineering-competition",
+      "verifiedSources": [
+        "https://pages.algoed.co/washu-ewb/science-engineering-competition"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "English Reading Comprehension Mastery Contest December 2026",
+      "change": "ประกาศปิดรับ 5 ธ.ค.; ย้ายไปหมวดปิดรับ",
+      "source": "https://www.camphub.in.th/english-reading-comprehension-mastery-contest-december-2026/"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "Thailand International Science Olympiad 2027 (TISO)",
+      "source": "https://tiso.iyora.or.id/",
+      "result": "ประกาศผู้จัดยังระบุปิด 6 ธ.ค.; ไม่ยืนยันเวลา ไม่เปลี่ยนสถานะระหว่างวัน"
+    },
+    {
+      "name": "ค่ายสู่ฝันวันเป็นหมอ ครั้งที่ 32 (SUFUN)",
+      "source": "https://www.camphub.in.th/sufun-32nd/",
+      "result": "ยังเป็นวันปิดตามกำหนดเดิม; ไม่เปลี่ยนสถานะระหว่างวัน"
+    }
+  ],
+  "limitations": [
+    "รอบวันอาทิตย์ เน้นต่างประเทศและภูมิภาค; หมุนเวียน PSU / วิศวะ ม.อ. / SUT / วิศวะ มทส. ไม่พบรายการใหม่ที่ยืนยันได้",
+    "TCIA/Floaino ยังไม่ยืนยันฟอร์ม และรายละเอียดช่วงอายุเปลี่ยนจากผลรอบก่อน จึงไม่เพิ่ม",
+    "OpenCom CU เป็นงานเปิดบ้าน ไม่ใช่ค่าย; MC Academic Contest ยังยืนยันลิงก์สมัครไม่ได้",
+    "บางแบบฟอร์มเปิดตรวจไม่ได้ ไม่รับรองความจุและไม่ส่งฟอร์ม; เวลาปิดสมมติสำหรับแสดงผลระบุในหมายเหตุ"
+  ]
+}
