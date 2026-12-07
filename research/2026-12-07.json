@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-07",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 3 งาน, เพิ่มวันสิ้นสุด Explorables, ปิดรับตามกำหนด 4 งาน และเปลี่ยน GYIIF เป็นติดตาม",
+  "added": [
+    {
+      "name": "Asian Try Zero-G 2027: รอบคัดเลือกประเทศไทย",
+      "state": "open",
+      "deadline": "2026-12-12",
+      "source": "https://www.nstda.or.th/spaceeducation/atzg2027/",
+      "verifiedSources": [
+        "https://www.nstda.or.th/spaceeducation/atzg2027/"
+      ]
+    },
+    {
+      "name": "American Computer Science League (ACSL) 2026–27: ช่องทางไทย",
+      "state": "open",
+      "deadline": "2026-12-25",
+      "source": "https://www.phiconnections.org/competitions/acsl",
+      "verifiedSources": [
+        "https://www.phiconnections.org/competitions/acsl",
+        "https://form.jotform.com/PhiCon/acsl-2026-2027-team-registration",
+        "https://www.acsl.org/"
+      ]
+    },
+    {
+      "name": "Future Impact Challenge 2027",
+      "state": "open",
+      "deadline": "Unknown",
+      "source": "https://futureimpactchallenge.nextgenaicollective.com/?from=global&lang=en",
+      "verifiedSources": [
+        "https://futureimpactchallenge.nextgenaicollective.com/?from=global&lang=en"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "Hack Club Explorables Challenge 2026–27",
+      "change": "เพิ่มวันสิ้นสุด 20 ม.ค.; หน้าเจ้าภาพยังเป็น RSVP",
+      "source": "https://hourofai.org/en-US/explorables-challenge",
+      "verifiedSources": [
+        "https://hourofai.org/en-US/explorables-challenge",
+        "https://explorables.hackclub.com/"
+      ]
+    },
+    {
+      "name": "Thailand International Science Olympiad 2027 (TISO)",
+      "change": "ปิดตามวันรับสมัคร 6 ธ.ค. 2569 ที่ผู้จัดระบุ ไม่พบประกาศขยาย; กำหนดชำระเงิน 13 ธ.ค. แยกจากสมัคร",
+      "source": "https://tiso.iyora.or.id/",
+      "verifiedSources": [
+        "https://tiso.iyora.or.id/"
+      ]
+    },
+    {
+      "name": "ประกวดคลิป TikTok รณรงค์แก้ปัญหายาเสพติด ครั้งที่ 16",
+      "change": "ปิดรับตามกำหนด 6 ธ.ค. 2569 ไม่พบประกาศขยาย",
+      "source": "https://www.camphub.in.th/rmutp-tiktok-anti-drug-clip-contest/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/rmutp-tiktok-anti-drug-clip-contest/"
+      ]
+    },
+    {
+      "name": "ค่ายสู่ฝันวันเป็นหมอ ครั้งที่ 32 (SUFUN)",
+      "change": "ปิดรับตามกำหนด 6 ธ.ค. 2569 ไม่พบประกาศขยาย",
+      "source": "https://www.camphub.in.th/sufun-32nd/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/sufun-32nd/"
+      ]
+    },
+    {
+      "name": "Young Changemakers Speech Contest 2026",
+      "change": "หมดเขตส่งคลิปตามประกาศ 6 ธ.ค. 2569 ไม่พบประกาศขยาย",
+      "source": "https://www.camphub.in.th/young-changemakers-speech-contest-2026/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/young-changemakers-speech-contest-2026/"
+      ]
+    },
+    {
+      "name": "Global Youth Invention and Innovation Fair 2027 (GYIIF)",
+      "change": "วันปิดในคู่มือผ่านแล้ว แต่หน้าลงทะเบียนแสดงเปิด; เปลี่ยนเป็นติดตาม",
+      "source": "https://api-dashboard.iysa.or.id/media/coreapps/events/guidebooks/gyiif-2027-1795514603411-o.pdf",
+      "verifiedSources": [
+        "https://api-dashboard.iysa.or.id/media/coreapps/events/guidebooks/gyiif-2027-1795514603411-o.pdf",
+        "https://gyiif.or.id/registration/homeregist?jalur=inter"
+      ]
+    }
+  ],
+  "limitations": [
+    "หมุนแหล่ง CMKL, RSU Academic, ม.บูรพา และ ม.วลัยลักษณ์; ไม่พบค่ายใหม่ของสถาบันเหล่านี้ที่ยืนยันได้",
+    "ยังไม่ยืนยันการเปิดรอบสมัครที่สองของ BME Playground; หน้า CampHUB ฉบับเต็มยังแสดงปิดรับ 4 ธ.ค. แม้ผลค้นบางรายการแสดง 15 ธ.ค.",
+    "Explorables: ยังไม่พบปุ่มส่งงานและเวลาปิดจริง ณ รอบเช้า ไม่ได้ส่งฟอร์มใด ๆ"
+  ]
+}
