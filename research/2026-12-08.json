@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-08",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 6 รายการ (เปิดรับ 5, เตรียมเปิด 1); ย้ายค่ายปิดรับ 2 ค่าย",
+  "coverage": {
+    "focus": "หุ่นยนต์ ไฟฟ้า สมองกลฝังตัว วิศวกรรม และเวทีมัธยม",
+    "rotation": [
+      "Phayao",
+      "NSTDA",
+      "NECTEC",
+      "NIA"
+    ],
+    "alsoChecked": [
+      "สสวท. / อพวช.",
+      "Kasetsart AERO CAMP",
+      "AAPT / ASEEDER / Phi Connections",
+      "AlgoEd Cornell EWB",
+      "CampHUB / แหล่งผู้จัด"
+    ]
+  },
+  "added": [
+    {
+      "name": "ค่ายสานฝันคนการบิน ครั้งที่ 22 (AERO CAMP KU)",
+      "state": "open",
+      "deadline": "2026-12-20",
+      "source": "https://docs.google.com/forms/d/e/1FAIpQLScZiWo0XJnjakvfcFiCzRsHFu7ia_D9g4WyWEEW7tAFc0m2fQ/viewform",
+      "verifiedSources": [
+        "https://docs.google.com/forms/d/e/1FAIpQLScZiWo0XJnjakvfcFiCzRsHFu7ia_D9g4WyWEEW7tAFc0m2fQ/viewform",
+        "https://www.camphub.in.th/ku-aerocamp-22/"
+      ]
+    },
+    {
+      "name": "ประกวดคลิป AI เพื่ออนาคตที่ยั่งยืน (Science Film Festival 2026)",
+      "state": "open",
+      "deadline": "2026-12-30",
+      "source": "https://sciencefilm.ipst.ac.th/contest",
+      "verifiedSources": [
+        "https://sciencefilm.ipst.ac.th/contest",
+        "https://curiosity.nsm.or.th/index.php/th/node/8716"
+      ]
+    },
+    {
+      "name": "Cornell EWB Science & Engineering Competition 2027",
+      "state": "open",
+      "deadline": "2027-01-14",
+      "source": "https://pages.algoed.co/cornell-ewb/science-engineering-competition",
+      "verifiedSources": [
+        "https://pages.algoed.co/cornell-ewb/science-engineering-competition"
+      ]
+    },
+    {
+      "name": "PhysicsBowl (AAPT) 2027: ช่องทางไทย",
+      "state": "upcoming",
+      "deadline": "2027-03-03",
+      "source": "https://www.phiconnections.org/competitions/physicsbowl",
+      "verifiedSources": [
+        "https://www.phiconnections.org/competitions/physicsbowl",
+        "https://www.seedcomp.asia/physicsbowl/"
+      ]
+    },
+    {
+      "name": "Kangaroo Math Thailand 2027",
+      "state": "open",
+      "deadline": "2027-03-12",
+      "source": "https://www.phiconnections.org/competitions/kmt",
+      "verifiedSources": [
+        "https://www.phiconnections.org/competitions/kmt",
+        "https://www.phiconnections.org/post/hippo-kangaroo-math-2027-registration-now-open"
+      ]
+    },
+    {
+      "name": "HIPPO English Without Borders 2027: รอบประเทศไทย",
+      "state": "open",
+      "deadline": "2027-02-27",
+      "source": "https://www.phiconnections.org/hippoenglish",
+      "verifiedSources": [
+        "https://www.phiconnections.org/hippoenglish",
+        "https://www.phiconnections.org/post/hippo-kangaroo-math-2027-registration-now-open"
+      ]
+    }
+  ],
+  "updated": [
+    {
+      "name": "Matsci Youth Camp: Mystery in Wonderland",
+      "change": "ย้ายเข้าหมวดปิดรับตามวันรับสมัครเดิม 7 ธ.ค.",
+      "source": "https://www.camphub.in.th/matsci-youth-camp-mystery-in-wonderland/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/matsci-youth-camp-mystery-in-wonderland/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdGDCMU_YlOVyF86bwrI-SBWI378KQyhX-7nstm0st6723Ztw/viewform"
+      ]
+    },
+    {
+      "name": "ค่ายอยากเป็นหมอสัตว์ ครั้งที่ 22",
+      "change": "ย้ายเข้าหมวดปิดรับตามวันรับสมัครเดิม 7 ธ.ค.",
+      "source": "https://www.camphub.in.th/vet-cmu-camp-22/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/vet-cmu-camp-22/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSdpo5F3GQgVFVni3V-XeCyPKKpihJIkiDAXZH0x-Cgj4vK5ZQ/closedform"
+      ]
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "Hack Club Explorables Challenge 2026–27",
+      "result": "หน้า Hack Club ยังเป็น RSVP จากหน้าเว็บและ HTML สด; หน้า partner ระบุ 7 ธ.ค.–20 ม.ค. แต่ยังไม่พบฟอร์มหลัก จึงไม่เปลี่ยนสถานะ",
+      "verifiedSources": [
+        "https://explorables.hackclub.com/",
+        "https://hourofai.org/en-US/explorables-challenge"
+      ]
+    },
+    {
+      "name": "LSP Case Competition 2026",
+      "result": "ยังระบุปิด 9 ธ.ค. ไม่พบประกาศขยาย",
+      "verifiedSources": [
+        "https://www.camphub.in.th/lsp-case-competition-2026/"
+      ]
+    }
+  ],
+  "limitations": [
+    "BME Playground 4th: CampHUB แสดง 15 ธ.ค. แต่ฟอร์มไม่เปิดให้อ่านโดยไม่ได้ลงชื่อเข้าใช้ รอบสองยังยืนยันไม่ได้และคู่มือรอบแรกระบุ 4 ธ.ค.",
+    "Deep Learning Camp ม.หอการค้าไทยมีประกาศเดิม แต่ CampHUB ระบุปิดก่อนกำหนดและวันประกาศรายชื่อผ่านแล้ว; ไม่ลงเป็นงานเปิดรับ",
+    "Siemens Expedite เป็นงานอุดมศึกษาเท่านั้น; ไม่เพิ่มในรอบโฟกัสเยาวชน",
+    "วันที่เพิ่มลงเว็บไม่ใช่วันแรกที่ผู้จัดเปิดสมัคร; ไม่ส่งแบบฟอร์มใด ๆ"
+  ]
+}
