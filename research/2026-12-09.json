@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-09",
+  "timezone": "Asia/Bangkok",
+  "summary": "เปลี่ยน Explorables เป็นเปิดรับ และย้าย IELTS School Cup ไปหมวดปิดรับ; ไม่เพิ่มงานที่ยังยืนยันไม่ได้",
+  "coverage": {
+    "focus": "เครื่องกล โยธา อุตสาหการ และโอกาสมัธยมสายเทคโนโลยี",
+    "rotation": [
+      "depa",
+      "GISTDA",
+      "CampHUB",
+      "PorTCAS"
+    ]
+  },
+  "added": [],
+  "updated": [
+    {
+      "name": "Hack Club Explorables Challenge 2026–27",
+      "change": "เปิดรับ: ผู้จัดมีหน้า Explore และทางสร้างโปรเจกต์หลังล็อกอิน",
+      "source": "https://explorables.hackclub.com/",
+      "verifiedSources": [
+        "https://explorables.hackclub.com/",
+        "https://explorables.hackclub.com/explore",
+        "https://hourofai.org/en-US/explorables-challenge"
+      ]
+    },
+    {
+      "name": "C-Bright IELTS School Cup",
+      "change": "ย้ายเข้าหมวดปิดรับหลัง 8 ธ.ค.",
+      "source": "https://www.camphub.in.th/ielts-school-cup/",
+      "verifiedSources": [
+        "https://www.camphub.in.th/ielts-school-cup/"
+      ]
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "LSP Case Competition 2026",
+      "reason": "แบบสมัครยังเปิดอ่านและคงวันปิด 9 ธ.ค. ตามประกาศ ไม่ยืนยันเวลาปิด",
+      "sources": [
+        "https://www.camphub.in.th/lsp-case-competition-2026/",
+        "https://docs.google.com/forms/d/e/1FAIpQLSd_vXnZ83MoDTvNl4Bq1fm7pgwAMNpboxSBOwGThhl0pA4JsQ/viewform"
+      ]
+    }
+  ],
+  "watch": [
+    {
+      "name": "MC ACADEMIC CONTEST 2027",
+      "reason": "ลิงก์สมัคร Canva QR เปิดตรวจไม่ได้",
+      "source": "https://www.camphub.in.th/mc-academic-contest-2027/"
+    },
+    {
+      "name": "PEd-ESC",
+      "reason": "พบวันปิดไม่ตรงกันและอ่านฟอร์มผู้จัดไม่ได้",
+      "source": "https://www.camphub.in.th/ped-esc/"
+    }
+  ]
+}
