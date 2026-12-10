@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-10",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 2 งานออนไลน์สายซอฟต์แวร์และสิ่งแวดล้อม แก้ข้อมูล IEOx และย้าย LSP เข้าหมวดปิดรับ",
+  "coverage": {
+    "focus": "เคมี สิ่งแวดล้อม พลังงาน ชีวการแพทย์ และ hackathon มัธยม",
+    "rotation": [
+      "TCASter",
+      "Devpost",
+      "MLH",
+      "lablab"
+    ]
+  },
+  "added": [
+    {
+      "name": "HackOut! 2027: Technology for Good",
+      "state": "open",
+      "source": "https://hackout-branchout.devpost.com/rules",
+      "registrationDeadline": "2027-01-01T12:00:00+07:00",
+      "submissionDeadline": "2027-02-01T11:59:00+07:00"
+    },
+    {
+      "name": "unihacks 2026–27",
+      "state": "open",
+      "source": "https://unihacks-youth.devpost.com/",
+      "registrationDeadline": "Unknown",
+      "submissionDeadline": "2027-01-26T05:00:00+07:00"
+    }
+  ],
+  "updated": [
+    {
+      "name": "IEOx Essay Challenge 2026/27",
+      "change": "เดี่ยวหรือทีม 1–3; สมัครและส่งเรียงความไม่ระบุชื่อปิดเวลาเดียวกัน 16 ธ.ค. 06:59 น. ไทย",
+      "source": "https://files.ieo-official.org/2026/Essay_Challenge_26_27_Regulations.pdf"
+    },
+    {
+      "name": "LSP Case Competition 2026",
+      "change": "ปิดตามกำหนด 9 ธ.ค. ไม่พบขยายเวลา ไม่ยืนยันชั่วโมงปิด",
+      "source": "https://www.camphub.in.th/lsp-case-competition-2026/"
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "AI Game Making @ Bangkok 2026",
+      "reason": "ประกาศ MIT คงกำหนด 10 ธ.ค. 18:00 ICT",
+      "source": "https://www.media.mit.edu/events/game-making/"
+    }
+  ],
+  "watch": [
+    {
+      "name": "AI for Human Impact (BASIS)",
+      "reason": "อ่านหน้าผู้จัดและกติกาฉบับเต็มไม่ได้ในการตรวจนี้ ยังไม่เพิ่ม",
+      "source": "https://basisglobalhackathon.devpost.com/"
+    }
+  ]
+}
