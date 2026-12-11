@@ -270,10 +270,10 @@
     "cost": "500 บาท/ทีม",
     "team": "3 คน",
     "prize": "เงินรางวัลรวม 10,000 บาท",
-    "registrationState": "open",
+    "registrationState": "closed",
     "discoverySource": "https://www.camphub.in.th/ku-earth-science-quiz-contest-6/",
     "applyLink": "https://www.camphub.in.th/ku-earth-science-quiz-contest-6/",
-    "checked": "2026-12-03",
+    "checked": "2026-12-11",
     "name": "การแข่งขันตอบปัญหาวิทยาศาสตร์พื้นพิภพ ครั้งที่ 6",
     "organizer": "ภาควิชาวิทยาศาสตร์พื้นพิภพ มหาวิทยาลัยเกษตรศาสตร์",
     "type": "Competition",
@@ -1208,7 +1208,7 @@
     "fields": "Pharmacy, Health Sciences",
     "open": "2026-10-28",
     "close": "2026-12-10",
-    "registrationState": "open",
+    "registrationState": "closed",
     "gradeLevel": "ม.1–ม.6 ปีการศึกษา 2569 และ Homeschool/GED ตามเงื่อนไข",
     "description": "ค่ายเปิดบ้านแนะแนวเภสัชศาสตร์และกิจกรรมฐานปฏิบัติการ",
     "eligible": "ม.1–ม.6 ปีการศึกษา 2569 และ Homeschool/GED ตามเงื่อนไข",
@@ -1220,7 +1220,7 @@
     "applyLink": "https://www.camphub.in.th/mupy-open-capsule-23/",
     "officialWebsite": "https://www.camphub.in.th/mupy-open-capsule-23/",
     "discoverySource": "https://www.camphub.in.th/mupy-open-capsule-23/",
-    "checked": "2026-12-03",
+    "checked": "2026-12-11",
     "closeAt": "2026-12-10T23:59:59+07:00",
     "notes": "เวลาไม่ระบุ ใช้สิ้นวันไทยเพื่อแสดงผลเท่านั้น",
     "openAt": "2026-10-28T00:00:00+07:00"
@@ -1381,7 +1381,7 @@
     "scope": "domestic",
     "fields": "Game Development, AI, 3D",
     "closeAt": "2026-12-10T18:00:00+07:00",
-    "registrationState": "open",
+    "registrationState": "closed",
     "gradeLevel": "เปิดทั่วไปตามประกาศ",
     "description": "ร่วมสร้างและทดสอบเกม 3D ที่ใช้ AI ในกระบวนการพัฒนา ส่งเกมคืนวันที่ 17 ธ.ค. และสามทีมแรกนำเสนอวันที่ 18 ธ.ค.",
     "eligible": "ผู้มีประสบการณ์พัฒนาเกมหรือเคยใช้ AI สร้างเกม ผู้จัดไม่ได้จำกัดระดับชั้นบนหน้าประกาศ",
@@ -1392,7 +1392,7 @@
     "officialWebsite": "https://www.media.mit.edu/events/game-making/",
     "notes": "ปิดรับ 18:00 น. เวลาไทยตามหน้าผู้จัด; ยังอ่านคู่มือฉบับเต็มและยืนยันว่าฟอร์มรับคำตอบไม่ได้",
     "discoverySource": "https://www.media.mit.edu/events/game-making/",
-    "checked": "2026-12-04"
+    "checked": "2026-12-11"
   },
   {
     "open": "Unknown",
@@ -1404,7 +1404,7 @@
     "organizer": "Bangkok Bank and MIT Media Lab",
     "scope": "domestic",
     "fields": "Game Development, AI, Pitching",
-    "registrationState": "open",
+    "registrationState": "closed",
     "gradeLevel": "ทุกวัย",
     "description": "นำต้นแบบเกมที่มี AI ไปสาธิตและ pitch ต่อผู้เชี่ยวชาญ",
     "eligible": "ทุกวัย ต้องมีต้นแบบหรือเกมที่ใช้ AI อยู่แล้ว และสามารถสาธิตพร้อมอธิบายแนวคิดและการลงมือทำ",
@@ -1415,7 +1415,7 @@
     "officialWebsite": "https://www.media.mit.edu/events/game-making/",
     "notes": "ประกาศจำกัด 30 ทีม; หน้าแยกของ Accelerator ไม่ยืนยันเวลาปิด จึงไม่ใช้เวลา 18:00 ของ AI Game Making; ยังอ่านคู่มือฉบับเต็มและยืนยันว่าฟอร์มรับคำตอบไม่ได้",
     "discoverySource": "https://www.media.mit.edu/events/game-making/",
-    "checked": "2026-12-04"
+    "checked": "2026-12-11"
   },
   {
     "open": "Unknown",
@@ -1585,7 +1585,7 @@
   {
     "type": "Competition",
     "scope": "domestic",
-    "registrationState": "open",
+    "registrationState": "closed",
     "open": "Unknown",
     "close": "2026-12-10",
     "cost": "600 บาทต่อทีม",
@@ -1603,7 +1603,7 @@
     "officialWebsite": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/",
     "notes": "ประกาศที่คณะส่งให้ CampHUB ระบุถึง 10 ธ.ค. หรือเต็ม 90 ทีม; ไม่ระบุเวลาและยืนยันที่ว่างจากแบบฟอร์มไม่ได้; เว็บใช้สิ้นวันไทยในการจัดสถานะเท่านั้น ไม่ใช่เวลาที่ผู้จัดยืนยัน",
     "discoverySource": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/",
-    "checked": "2026-12-05",
+    "checked": "2026-12-11",
     "closeAt": "2026-12-10T23:59:59+07:00"
   },
   {
@@ -1705,13 +1705,12 @@
     "scope": "domestic",
     "registrationState": "open",
     "open": "Unknown",
-    "close": "2026-12-11",
+    "close": "2026-12-18",
     "cost": "550 บาทหลังผ่านการคัดเลือก",
     "prize": "Unknown",
     "name": "ค่ายแนะแนวการศึกษา จุฬาฯ–อุตรดิตถ์ ครั้งที่ 18",
     "organizer": "กลุ่มนิสิตจุฬาลงกรณ์มหาวิทยาลัย จังหวัดอุตรดิตถ์ ภายใต้ อบจ.",
     "fields": "Education, University Guidance",
-    "closeAt": "2026-12-11T23:59:59+07:00",
     "gradeLevel": "ม.4–ม.6",
     "description": "ค่ายค้างคืน 3 วัน 2 คืน ทำความรู้จักคณะต่าง ๆ ของจุฬาฯ ผ่านกิจกรรมและพูดคุยกับรุ่นพี่",
     "eligible": "นักเรียน ม.4–ม.6; ประกาศเปิดรับ 150 คน",
@@ -1720,9 +1719,9 @@
     "team": "รายบุคคล",
     "applyLink": "https://forms.gle/Xfo4scVnzpmkpV9E8",
     "officialWebsite": "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/",
-    "notes": "ประกาศกิจกรรมที่ผู้จัดส่งให้ CampHUB; ไม่ยืนยันสถานะแบบฟอร์มและเวลาปิด ระบบใช้สิ้นวันไทยเพื่อจัดสถานะเท่านั้น",
+    "notes": "ประกาศกิจกรรมที่ผู้จัดส่งให้ CampHUB; ผู้จัดประกาศขยายถึง 18 ธ.ค. 2569 ไม่ระบุเวลาปิด; ยังยืนยันการส่งฟอร์มไม่ได้.",
     "discoverySource": "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/",
-    "checked": "2026-12-06"
+    "checked": "2026-12-11"
   },
   {
     "type": "Competition",
@@ -2074,5 +2073,28 @@
     "discoverySource": "https://unihacks-youth.devpost.com/",
     "notes": "หน้า Devpost เปิดให้เข้าร่วมและระบุเวลาปิดส่งผลงาน แต่ไม่พบกำหนดปิดสมัครแยก ขนาดทีม หรือค่าธรรมเนียม. โจทย์อ้างอิงประเด็นที่ UNICEF ทำงาน ไม่ได้ระบุว่า UNICEF เป็นผู้จัด.",
     "checked": "2026-12-10"
+  },
+  {
+    "name": "AI for Human Impact 2027",
+    "organizer": "Network for K-12 Neurodiversity Education and Advocacy (NNEA) และทีมผู้จัดนักเรียน",
+    "type": "Hackathon",
+    "scope": "international",
+    "fields": "AI, EdTech, Accessibility, Sustainability, Health",
+    "open": "2026-11-22",
+    "close": "16 ม.ค. 2570 (Pacific Time)",
+    "registrationState": "open",
+    "gradeLevel": "Grade 9–12 อายุ 13–19 ปี",
+    "description": "สร้างต้นแบบ AI แก้ปัญหาด้านการศึกษา สุขภาพ การเข้าถึง หรือความยั่งยืน โดยให้ผู้ใช้จริงช่วยให้ข้อเสนอแนะ",
+    "eligible": "นักเรียน Grade 9–12 จากทั่วโลก อายุ 13–19 ปี ทุกคนต้องใช้อีเมลที่โรงเรียนออกให้; อายุต่ำกว่า 18 ปีต้องได้รับอนุญาตจากผู้ปกครอง",
+    "eventDate": "พัฒนาผลงาน 6–12 ก.พ. ตามเวลา PT; ปิดส่ง 13 ก.พ. 2570 เวลา 15:00 น. ไทย",
+    "location": "ออนไลน์",
+    "team": "2–4 คน ต่างโรงเรียนได้",
+    "cost": "ฟรี",
+    "prize": "รางวัลเงินสดตามกติกา",
+    "applyLink": "https://aiforhumanimpact.devpost.com/",
+    "officialWebsite": "https://aiforhumanimpact.devpost.com/rules",
+    "discoverySource": "https://aiforhumanimpact.devpost.com/rules",
+    "notes": "สมัครแยกทุกคนถึง 16 ม.ค. PT โดยไม่ระบุเวลาปิด. ส่งโค้ดสาธารณะ เดโมไม่เกิน 3 นาที และหลักฐานว่ามีผู้ใช้จริงช่วยปรับงานโดยไม่เปิดข้อมูลส่วนตัว. เดดไลน์ส่งคือสิ้นวันที่ 12 ก.พ. ตาม PT.",
+    "checked": "2026-12-11"
   }
 ]
