@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-11",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม AI for Human Impact; ขยายวันปิดรับค่ายจุฬาฯ–อุตรดิตถ์; ย้าย 5 รายการที่ครบกำหนดไปหมวดปิดรับ",
+  "coverage": {
+    "focus": "วิทยาศาสตร์ แพทย์ วิจัย และโอกาสสายเกม/AI",
+    "rotation": [
+      "Kaggle",
+      "itch.io",
+      "Global Game Jam",
+      "WRO"
+    ]
+  },
+  "added": [
+    {
+      "name": "AI for Human Impact 2027",
+      "source": "https://aiforhumanimpact.devpost.com/rules",
+      "verifiedSources": [
+        "https://aiforhumanimpact.devpost.com/",
+        "https://aiforhumanimpact.devpost.com/rules",
+        "https://aiforhumanimpact.devpost.com/details/dates"
+      ],
+      "registrationDeadline": "2027-01-16 (PT; hour not specified)",
+      "submissionDeadline": "2027-02-13T15:00:00+07:00"
+    }
+  ],
+  "updated": [
+    {
+      "name": "ค่ายแนะแนวการศึกษา จุฬาฯ–อุตรดิตถ์ ครั้งที่ 18",
+      "change": "ผู้จัดขยายจาก 11 เป็น 18 ธ.ค. 2569 ไม่ระบุชั่วโมงปิด; ยังตรวจการส่งฟอร์มไม่ได้",
+      "source": "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/"
+    },
+    {
+      "name": "การแข่งขันตอบปัญหาวิทยาศาสตร์พื้นพิภพ ครั้งที่ 6",
+      "change": "ย้ายไปหมวดปิดรับหลังครบกำหนด 10 ธ.ค. 2569",
+      "source": "https://www.camphub.in.th/ku-earth-science-quiz-contest-6/"
+    },
+    {
+      "name": "23rd Open Capsule ค่ายเปิดบ้านเภสัชมหิดล",
+      "change": "ย้ายไปหมวดปิดรับหลังครบกำหนด 10 ธ.ค. 2569",
+      "source": "https://www.camphub.in.th/mupy-open-capsule-23/"
+    },
+    {
+      "name": "AI Game Making @ Bangkok 2026",
+      "change": "ย้ายไปหมวดปิดรับหลังครบกำหนด 10 ธ.ค. 2569",
+      "source": "https://www.media.mit.edu/events/game-making/"
+    },
+    {
+      "name": "AI Game Accelerator @ Bangkok 2026",
+      "change": "ย้ายไปหมวดปิดรับหลังครบกำหนด 10 ธ.ค. 2569",
+      "source": "https://www.media.mit.edu/events/game-making/"
+    },
+    {
+      "name": "Burapha Medical Science Quiz 2027 (3rd BTMIC)",
+      "change": "ย้ายไปหมวดปิดรับหลังครบกำหนด 10 ธ.ค. 2569",
+      "source": "https://www.camphub.in.th/btmic-2027-burapha-medical-science-quiz/"
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "YRC Coding Contest 2026",
+      "reason": "ประกาศยังระบุวันที่ 11 ธ.ค. แต่ไม่พบเวลาปิดที่ยืนยันได้",
+      "source": "https://tumport.com/events/320"
+    },
+    {
+      "name": "Thailand VEX V5 National Championship 26–27 (High School)",
+      "reason": "คงเวลาเดิมตามแพลตฟอร์ม; ข้อความผู้จัดแสดง 10 ธ.ค. ไม่ระบุเขตเวลา",
+      "source": "https://events.vex.com/it/robot-competitions/vex-robotics-competition/RE-V5RC-26-4339.html"
+    },
+    {
+      "name": "Global Game Jam 2027",
+      "reason": "DPU และม.รังสิตระบุ 18+; GGJ Next เป็นทางเข้าร่วมเกมแจมเยาวชนออนไลน์ แต่การส่งประกวด G4C ต้องส่งอีกระบบและมี G4C อยู่แล้ว จึงไม่เพิ่มซ้ำ",
+      "sources": [
+        "https://globalgamejam.org/jam-sites/2027/ggj27-dpujam",
+        "https://globalgamejam.org/jam-sites/2027/ggj27-rangsit-university",
+        "https://itch.io/jam/ggj-next-2027"
+      ]
+    }
+  ]
+}
