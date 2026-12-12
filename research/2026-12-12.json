@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-12",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่มค่าย Data Science ธรรมศาสตร์และการแข่งขันตอบปัญหาเภสัชศาสตร์; ย้าย YRC และ VEX High School ไปหมวดปิดรับ",
+  "coverage": {
+    "focus": "วิศวกรรม คอมพิวเตอร์ หุ่นยนต์ และธุรกิจ/ไอเดียออกแบบ",
+    "rotation": [
+      "FIRST",
+      "RoboCupJunior",
+      "VEX Events",
+      "NASA Space Apps"
+    ]
+  },
+  "added": [
+    {
+      "name": "World of Data Camp 2026: Mystery Case",
+      "source": "https://www.worldofdata.camp/",
+      "verifiedSources": [
+        "https://www.worldofdata.camp/",
+        "https://www.camphub.in.th/world-of-data-camp-2026/"
+      ],
+      "registrationDeadline": "2027-01-02T23:59:00+07:00",
+      "eventDate": "2027-01-22 ถึง 2027-01-24"
+    },
+    {
+      "name": "3rd Pharmacy Academic Competition by PSAT",
+      "source": "https://www.pharmcompbypsat.com/",
+      "verifiedSources": [
+        "https://www.pharmcompbypsat.com/",
+        "https://www.camphub.in.th/psat-pharmacy-academic-competition-3/"
+      ],
+      "registrationDeadline": "2026-12-13 (ไม่พบเวลาปิด)",
+      "eventDate": "คัดเลือก 2026-12-26; ชิงชนะเลิศ 2027-01-16"
+    }
+  ],
+  "updated": [
+    {
+      "name": "YRC Coding Contest 2026",
+      "change": "ปิดรับหลัง 11 ธ.ค. ไม่พบขยายเวลา; ลบ timestamp สมมติ",
+      "source": "https://tumport.com/events/320"
+    },
+    {
+      "name": "Thailand VEX V5 National Championship 26–27 (High School)",
+      "change": "ปิดรับหลังครบกำหนดตามเวลาแพลตฟอร์ม",
+      "source": "https://events.vex.com/it/robot-competitions/vex-robotics-competition/RE-V5RC-26-4339.html"
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "Asian Try Zero-G 2027: รอบคัดเลือกประเทศไทย",
+      "reason": "ผู้จัดยืนยันส่งใบสมัครพร้อมแนวคิดก่อน 23:59 น. วันที่ 12 ธ.ค.; ไม่ส่งฟอร์มและไม่ปิดก่อนกำหนด",
+      "source": "https://www.nstda.or.th/spaceeducation/atzg2027/"
+    },
+    {
+      "name": "Harbour.Space@UTCC AI Competition (HAIC)",
+      "reason": "ผู้จัดยังระบุปิด 15 ก.พ. รอบคัดเลือก 27 ก.พ.; มีรายการแล้ว ไม่เพิ่มซ้ำ",
+      "source": "https://codeleagues.com/haic"
+    },
+    {
+      "name": "TNI Digital Innovation Challenge 2026",
+      "reason": "กำหนดปิด 12 ธ.ค. หรือเต็มก่อน และอบรมเช้าวันเดียวกัน; ไม่ยืนยันสถานะฟอร์มหรือว่าสมัครใหม่ทันอบรม จึงไม่ลงเป็นรายการเปิด",
+      "source": "https://www.camphub.in.th/tni-digital-innovation-challenge-2026/"
+    },
+    {
+      "name": "FIRST / RoboCupJunior / NASA Space Apps",
+      "reason": "รอบค้นนี้ไม่พบประกาศเปิดใหม่ที่ยืนยันเงื่อนไขสำหรับนักเรียนไทยและไม่ซ้ำ"
+    }
+  ]
+}
