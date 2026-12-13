@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-13",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 2 hackathon ออนไลน์และ 1 เวทีนวัตกรรมไทย; ย้าย Asian Try Zero-G รอบไทยไปหมวดปิดรับ",
+  "coverage": {
+    "focus": "International / Regional และวิศวกรรม–ข้อมูล",
+    "rotation": [
+      "CU",
+      "CU Engineering",
+      "KU",
+      "KU Engineering"
+    ]
+  },
+  "added": [
+    {
+      "name": "Cosmo Hacks 2026",
+      "source": "https://cosmohacks.devpost.com/rules",
+      "sources": [
+        "https://cosmohacks.devpost.com/",
+        "https://cosmohacks.devpost.com/details/dates"
+      ],
+      "registrationDeadline": "2027-01-19T05:00:00+07:00",
+      "submissionDeadline": "2027-01-19T05:00:00+07:00"
+    },
+    {
+      "name": "SunnyHacks Jan 2027",
+      "source": "https://sunnyhacks-jan-2027.devpost.com/rules",
+      "sources": [
+        "https://sunnyhacks-jan-2027.devpost.com/",
+        "https://sunnyhacks-jan-2027.devpost.com/details/dates"
+      ],
+      "registrationDeadline": "Unknown",
+      "submissionDeadline": "2027-02-01T14:45:00+07:00"
+    },
+    {
+      "name": "TCIA 2027: Innovation Challenge",
+      "source": "https://tcia.floaino.com/categories/challenge?lang=en",
+      "sources": [
+        "https://tcia.floaino.com/?lang=en"
+      ],
+      "registrationDeadline": "2026-12-31 (ไม่พบเวลาปิด)",
+      "submissionDeadline": "2027-01-31T23:59:00+07:00"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Asian Try Zero-G 2027: รอบคัดเลือกประเทศไทย",
+      "source": "https://www.nstda.or.th/spaceeducation/atzg2027/",
+      "change": "ครบกำหนดส่ง 12 ธ.ค. ก่อน 23:59 น. ไม่พบประกาศขยาย"
+    }
+  ],
+  "unchanged": [
+    {
+      "name": "MedQuiz SUT 2027 / 3rd Pharmacy Academic Competition by PSAT",
+      "reason": "ประกาศยังระบุวันปิด 13 ธ.ค. ไม่ได้ยืนยันชั่วโมง ไม่ปิดก่อนกำหนด",
+      "sources": [
+        "https://www.camphub.in.th/medquiz-sut-2027/",
+        "https://www.pharmcompbypsat.com/"
+      ]
+    },
+    {
+      "name": "CiRA CORE CAMP #6",
+      "reason": "พบประกาศ แต่ยังไม่ได้ยืนยันกำหนดกิจกรรมจากช่องทางผู้จัดเพิ่มเติม จึงยังไม่ลงชุดนี้",
+      "source": "https://www.camphub.in.th/gtc-cira-core-camp-6/"
+    },
+    {
+      "name": "Checkpoint 1: Games for Good",
+      "reason": "มีรายการเดิม ไม่เพิ่มซ้ำ",
+      "source": "https://checkpoint-1.devpost.com/rules"
+    },
+    {
+      "name": "Youth Tech Asia Challenge",
+      "reason": "สถานะที่นั่งแยกตามหมวดและรุ่น; ไม่ยืนยันที่ว่างและรายละเอียดครบสำหรับรุ่นมัธยมในรอบนี้",
+      "source": "https://ytac.asia/registration"
+    }
+  ]
+}
