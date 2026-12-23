@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม Hackathon ไทย 3 งานและรวมร่างงานไทยเดิมที่ตรวจซ้ำ; อัปเดต Robo Rescue, COMPAS, ปิด PSAT และ AeroCamp",
+  "coverage": {
+    "focus": "Mechanical, Civil, Industrial, Materials; Robotics, Health, Hackathon",
+    "rotation": [
+      "MLH",
+      "lablab",
+      "Kaggle",
+      "itch.io"
+    ],
+    "limitations": "ค้นกลุ่มต่างประเทศพบ JanHacks แต่เวลาส่งในกติกาและปฏิทินขัดกัน; WEBQ3 ไม่ยืนยันคุณสมบัติอายุ/ประเทศ; Games for Change มีรายการเดิม; MLH/lablab/Kaggle ยังไม่พบงานที่ยืนยันครบ"
+  },
+  "added": [
+    {
+      "name": "MSDHS Social Innovation Hackathon 2027",
+      "source": "https://tpso-2.m-society.go.th/%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B8%E0%B8%A1%E0%B9%80%E0%B8%8A%E0%B8%B4%E0%B8%87%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%9A%E0%B8%B1%E0%B8%95%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%88%E0%B8%94%E0%B8%97%E0%B8%B3/",
+      "registrationDeadline": "2027-01-31 (ไม่ระบุเวลา)"
+    },
+    {
+      "name": "KMIDS Hackathon 2027: MedTech & Digital Health",
+      "source": "https://www.camphub.in.th/kmids-hackathon-2027-medtech-digital-health/",
+      "registrationDeadline": "2027-02-14T17:00:00+07:00"
+    },
+    {
+      "name": "Singburi Green Hackathon 2026",
+      "source": "https://www.camphub.in.th/singburi-green-hackathon-2026-2/",
+      "registrationDeadline": "2026-12-26 (ไม่ระบุเวลา)"
+    },
+    {
+      "name": "การแข่งขันตอบปัญหาทางวิศวกรรมศาสตร์ (EnTech Day 2027)",
+      "sources": [
+        "https://enapp.ubu.ac.th/App/entech2027/activity.php?id=quiz",
+        "https://enapp.ubu.ac.th/App/entech2027/index_activity.php"
+      ],
+      "registrationDeadline": "2027-01-22",
+      "deadlinePrecision": "date-only",
+      "eventDate": "ม.ต้น 28 ม.ค. / ม.ปลาย 29 ม.ค. 2570"
+    },
+    {
+      "name": "การแข่งขันโยนไข่ Egg Drop Challenge (EnTech Day 2027)",
+      "sources": [
+        "https://enapp.ubu.ac.th/App/entech2027/activity.php?id=egg-drop",
+        "https://enapp.ubu.ac.th/App/entech2027/index_activity.php"
+      ],
+      "registrationDeadline": "2027-01-15",
+      "deadlinePrecision": "date-only",
+      "eventDate": "28 ม.ค. 2570"
+    },
+    {
+      "name": "การแข่งขันหุ่นยนต์ควายตู้ KWAI-TOO ROBOT (EnTech Day 2027)",
+      "sources": [
+        "https://enapp.ubu.ac.th/App/entech2027/activity.php?id=robot",
+        "https://enapp.ubu.ac.th/App/entech2027/index_activity.php"
+      ],
+      "registrationDeadline": "2027-01-23",
+      "deadlinePrecision": "date-only",
+      "eventDate": "รุ่นไม่เกิน ม.ต้น 28 ม.ค. / รุ่นไม่เกิน ม.ปลาย 29 ม.ค. 2570"
+    },
+    {
+      "name": "SPIP Hack 2027: City of Tomorrow",
+      "sources": [
+        "https://hackathon.spip.in.th/index.html",
+        "https://hackathon.spip.in.th/timeline.html",
+        "https://www.spip.in.th/reimagining-the-city-of-tomorrow-spip-hack-2027-is-coming/"
+      ],
+      "registrationOpen": "2026-12-20T12:00:00+07:00",
+      "registrationDeadline": "Unknown as a separate cutoff",
+      "submissionDeadline": "2027-02-14T23:59:00+07:00",
+      "final": "2027-03-13/2027-03-14"
+    },
+    {
+      "name": "OEC Hackathon Season 3: LOCAL IGNITE",
+      "sources": [
+        "https://www.oec-ri.org/",
+        "https://www.onec.go.th/th.php/page/view/Newseducation/7097",
+        "https://www.camphub.in.th/oec-hackathon-season-3/"
+      ],
+      "registrationDeadline": "2027-01-07T18:00:00+07:00",
+      "regionalSubmissionDeadline": "2027-02-06T23:59:00+07:00",
+      "final": "2027-03-11/2027-03-13"
+    }
+  ],
+  "updated": [
+    {
+      "name": "ส.ส.ท.–สพฐ. ยุวชน 2570: Robo Rescue with microROS",
+      "source": "https://tpa.or.th/robot/files/2027/youth-info.pdf?v=20261222101321",
+      "change": "เพิ่มกำหนดอบรมและยืมอุปกรณ์ฟรี; ไม่เดาเวลาปิด"
+    },
+    {
+      "name": "COMPAS-PY1 / CPP1 จุฬาฯ รอบมกราคม 2570",
+      "source": "https://compas.cp.eng.chula.ac.th/register/compas-py1",
+      "change": "เปิดสมัครทั้งสองภาษา"
+    },
+    {
+      "name": "3rd Pharmacy Academic Competition by PSAT",
+      "source": "https://www.pharmcompbypsat.com/",
+      "change": "ปิดหลังขยายถึง 22 ธ.ค. 23:59 น."
+    },
+    {
+      "name": "ค่ายสานฝันคนการบิน ครั้งที่ 22 (AERO CAMP KU)",
+      "source": "https://www.camphub.in.th/ku-aerocamp-22/",
+      "change": "ปิดรับแล้ว"
+    }
+  ]
+}
