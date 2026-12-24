@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-24",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 6 กิจกรรม (GLOBE, CPE CTF, 2B-KMUTT, Rookie Hack, ME CAMP, LAODINSOR); ปิดค่ายจุฬาฯ–อุตรดิตถ์; ตรวจวันปิด AHS และ ACSL",
+  "coverage": {
+    "focus": "Chemical, Environment, Energy, Biomedical; Computer, Robotics, Engineering camps",
+    "rotation": [
+      "Global Game Jam",
+      "WRO",
+      "FIRST",
+      "RoboCupJunior"
+    ],
+    "limitations": "GGJ สองสถานที่ไทยกำหนด 18+ Only; FIRST Thailand รุ่น 8 จบ 11 ธ.ค.; WRO/RoboCupJunior ไม่พบประกาศสมัครไทยที่ยืนยันรุ่นใหม่. แบบฟอร์มค่ายและ Rookie Hack อ่านไม่สำเร็จ; ใช้ประกาศที่ผู้จัดส่ง CampHUB โดยบอกข้อจำกัด ไม่เดาเวลาปิด"
+  },
+  "added": [
+    {
+      "name": "GLOBE Student Research Competition (GLOBE SRC) 2027",
+      "source": "https://www.ipst.ac.th/news/126615/globe-src-2027.html",
+      "registrationDeadline": "2027-02-09 (ไม่ระบุเวลา)",
+      "notes": "สมัครและส่งผลงานภายใน 9 ก.พ. 2570 ไม่ระบุเวลา; ทางอีเมล globesrc@proj.ipst.ac.th; คู่มือเชื่อมจากประกาศ ไม่ยืนยันค่าธรรมเนียมหรือวันรอบชิง"
+    },
+    {
+      "name": "CPE CTF Highschool Edition 2027",
+      "source": "https://www.cpe.eng.cmu.ac.th/content-thaiview.php?view_id=CTF2027",
+      "registrationDeadline": "2027-01-08 (ไม่ระบุเวลา)",
+      "notes": "รับสมัคร 11 ธ.ค.–8 ม.ค. หรือจนเต็ม; ไม่ระบุเวลาปิด. วันจัดจากประกาศภาควิชา; กติกา https://ctf.cpecmu.com/rule ยังแสดงวัน/เวลา TBA; ค่าธรรมเนียมและที่ว่างไม่ยืนยัน"
+    },
+    {
+      "name": "2B-KMUTT รุ่นที่ 21 Future Leader Camp",
+      "source": "https://www.camphub.in.th/2b-kmutt-21-future-leader-camp/",
+      "registrationDeadline": "2027-01-15 (ไม่ระบุเวลา)",
+      "notes": "รายละเอียดจากประกาศที่มหาวิทยาลัยส่งให้ CampHUB; หน้าสมัครทางการอ่านรายละเอียดไม่ได้ในรอบนี้; ไม่ระบุเวลาปิด"
+    },
+    {
+      "name": "Rookie Hack 4 Health",
+      "source": "https://www.camphub.in.th/rookie-hack-4-health/",
+      "registrationDeadline": "2027-01-10 (ไม่ระบุเวลา)",
+      "notes": "ประกาศที่ SYSI ส่งให้ CampHUB; ไม่ระบุเวลาปิด; ลิงก์สมัครย่อเปิดอ่านไม่ได้ในรอบนี้ จึงยังไม่ยืนยันขั้นตอนส่งใบสมัคร"
+    },
+    {
+      "name": "ME CAMP ครั้งที่ 9",
+      "source": "https://www.camphub.in.th/me-camp-9th/",
+      "registrationDeadline": "2027-01-21 (ไม่ระบุเวลา)",
+      "notes": "ค่ายค้างคืน; ประกาศที่คณะส่งให้ CampHUB; ไม่ระบุเวลาปิด; ยังอ่านฟอร์มสมัครไม่ได้"
+    },
+    {
+      "name": "LAODINSOR CAMP 21",
+      "source": "https://www.camphub.in.th/laodinsor-camp-21/",
+      "registrationDeadline": "2027-01-12 (ไม่ระบุเวลา)",
+      "notes": "รายละเอียดจากประกาศที่ผู้จัดส่งให้ CampHUB; ไม่ระบุเวลาปิด; ยังอ่านฟอร์มสมัครไม่ได้"
+    }
+  ],
+  "updated": [
+    {
+      "name": "ค่ายแนะแนวการศึกษา จุฬาฯ–อุตรดิตถ์ ครั้งที่ 18",
+      "source": "https://www.camphub.in.th/chula-uttaradit-guidance-camp-18/",
+      "change": "ปิดรับหลัง 18 ธ.ค. ตามประกาศ"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "AHS Innovation Pitching",
+      "source": "https://allied.tu.ac.th/2026/11/%F0%9F%93%A2-%E0%B9%80%E0%B8%9B%E0%B8%B4%E0%B8%94%E0%B8%A3%E0%B8%B1%E0%B8%9A%E0%B8%AA%E0%B8%A1%E0%B8%B1%E0%B8%84%E0%B8%A3%E0%B9%81%E0%B8%A5%E0%B9%89%E0%B8%A7%E0%B8%99%E0%B9%8A%E0%B8%B2%E2%9D%97/",
+      "finding": "กำหนดเดิม 25 ธ.ค.; ไม่ระบุเวลา"
+    },
+    {
+      "name": "ACSL 2026–27: ช่องทางไทย",
+      "source": "https://www.phiconnections.org/competitions/acsl",
+      "finding": "กำหนดเดิม 25 ธ.ค.; ไม่ระบุเวลา"
+    }
+  ]
+}
