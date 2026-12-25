@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-25",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 4 กิจกรรม; ตรวจ VEX V5 พบข้อมูลวันปิดขัดกัน จัดเป็น watch; ตรวจ YPSC และ Singburi Green",
+  "coverage": {
+    "focus": "Engineering, networking, robotics; Friday science and health; official Instagram",
+    "rotation": [
+      "VEX Events",
+      "NASA Space Apps",
+      "CU",
+      "CU Engineering"
+    ],
+    "limitations": "IG CUEE ตรวจโพสต์และรูปได้; Google Forms ของ CUEE ต้อง login, ค่ายพยาบาลและ GUMYUM อ่านฟอร์มไม่ได้; ใช้ประกาศที่ผู้จัดส่ง CampHUB; ยังไม่ได้ยืนยัน NASA Space Apps รุ่นใหม่ ไม่สร้างรุ่นจากปีเดิม; เช็กเฉพาะกิจกรรมที่ระบุ"
+  },
+  "added": [
+    {
+      "name": "CUEE Camp ครั้งที่ 4 (2027)",
+      "source": "https://www.instagram.com/cuee_camp/p/DhUYW4WGwbP/",
+      "registrationDeadline": "2027-01-17 (ไม่ระบุเวลา)",
+      "notes": "ตรวจโพสต์และโปสเตอร์ IG ผู้จัด 25 ธ.ค.; ไม่ระบุเวลาปิด; ฟอร์มต้องเข้าสู่ระบบ Google จึงไม่ยืนยันรายละเอียดอื่น ไม่ใช้ข้อมูลค่ายรุ่นก่อนแทน"
+    },
+    {
+      "name": "Computer Network Infrastructure Challenge 2027 (CNIC2027)",
+      "source": "https://www.cpe.eng.cmu.ac.th/content-thaiview.php?view_id=CNIC2027",
+      "registrationDeadline": "2027-02-03T16:00:00+07:00",
+      "notes": "ทั้งสองคนต้องผ่าน Khan Academy Unit 2 the Internet; ส่งลิงก์คลิป 5–10 นาทีและหลักฐานอบรมตามกำหนด; คัด 10 ทีม; สถานะจากประกาศ ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "ค่ายสานฝันสู่พยาบาลสภากาชาดไทย ครั้งที่ 14",
+      "source": "https://www.camphub.in.th/sanfuncamp-14th/",
+      "registrationDeadline": "2027-01-10 (ไม่ระบุเวลา)",
+      "notes": "ประกาศที่ผู้จัดส่ง CampHUB; ฟอร์มอ่านไม่ได้; ไม่ระบุเวลาปิด"
+    },
+    {
+      "name": "ค่าย GUMYUM Vol.10",
+      "source": "https://www.camphub.in.th/gumyum-vol-10/",
+      "registrationDeadline": "2027-01-03 (ไม่ระบุเวลา)",
+      "notes": "ประกาศที่ผู้จัดส่ง CampHUB; ฟอร์มอ่านไม่ได้; ไม่ระบุเวลาปิด"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Thailand VEX V5 National Championship 26–27 (High School)",
+      "source": "https://events.vex.com/cs/robot-competitions/vex-robotics-competition/RE-V5RC-26-4339.html",
+      "change": "จาก closed เป็น watch; วันระบบใหม่ขัดกับข้อความและกำหนดชำระเดิม จึงไม่ยืนยันว่าเปิดอีกครั้ง"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "ค่ายนักรัฐศาสตร์รุ่นเยาว์ (YPSC) ครั้งที่ 20",
+      "source": "https://www.camphub.in.th/ypsc-20/",
+      "finding": "ยังระบุ 25 ธ.ค. 2569 ไม่ระบุเวลา"
+    },
+    {
+      "name": "Singburi Green Hackathon 2026",
+      "source": "https://www.camphub.in.th/singburi-green-hackathon-2026-2/",
+      "finding": "ยังระบุ 26 ธ.ค. 2569 เฉพาะโรงเรียนสังกัด สพม.สิงห์บุรี–อ่างทอง; ไม่ระบุเวลา"
+    }
+  ]
+}
