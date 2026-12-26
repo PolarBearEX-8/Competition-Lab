@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 7 งานแข่งขันสำหรับมัธยม; ปิด 3 รายการตามกำหนด; อัปเดต ME CAMP 9 จากโพสต์ Instagram ผู้จัด",
+  "coverage": {
+    "focus": "Engineering, AI, innovation, Saturday business and design; official Instagram",
+    "rotation": [
+      "KU",
+      "KU Engineering",
+      "KU Sriracha",
+      "KMUTT"
+    ],
+    "limitations": "คำค้น KU/KMUTT ไม่ได้หลักฐานกิจกรรมใหม่ในกลุ่มมัธยมรอบนี้; พบหน้าปีอื่น/ระดับอุดมศึกษา. IG ME CAMP อ่านประกาศจริง; ไม่ยืนยันกติกา CUEE เพิ่ม. ฟอร์ม ECO-INNOMATS และ MC ไม่เปิดอ่าน; EnTech ฟอร์มอ่านได้แต่ไม่ส่ง. ไม่บันทึกข้อมูลส่วนตัว."
+  },
+  "added": [
+    {
+      "name": "Youth Generative AI Challenge 2027",
+      "source": "https://openhouse.npru.ac.th/contest/detail/hoyZm3mQYm8BS1aD",
+      "registrationDeadline": "2027-01-08T23:59:00+07:00",
+      "notes": "หน้าระบบเปิดรับถึง 8 ม.ค. 23:59 น. ไทย; อนุมัติ 14/30 ณ วันที่ตรวจ. PDF กติกา https://openhouse.npru.ac.th/assets/contest/1797172747_d2591513471c37911223.pdf ขัดกันเรื่องจำนวน 30/40 คนและเวลาสอบ 50/120 นาที จึงยึดโควตาหน้าระบบและไม่ยืนยันเวลาทำข้อสอบ; ห้ามใช้ AI หรือสื่อภายนอกระหว่างสอบ."
+    },
+    {
+      "name": "ECO-INNOMATS HACK 2027",
+      "source": "https://www.matsci.sc.chula.ac.th/web2/eco-innomats-hack-2027/",
+      "registrationDeadline": "2027-01-31 (ไม่ระบุเวลา)",
+      "notes": "ประกาศภาควิชาระบุเปิดถึง 31 ม.ค. 2570; ไม่ระบุเวลาปิด; ยังเปิดอ่านแบบฟอร์มไม่ได้ จึงไม่ยืนยันกำหนดวันแข่งหรือที่ว่าง"
+    },
+    {
+      "name": "การประกวดสิ่งประดิษฐ์ระดับก่อนอุดมศึกษา (EnTech Day 2027)",
+      "source": "https://enapp.ubu.ac.th/App/entech2027/index_project.php",
+      "registrationDeadline": "2027-01-08 (ไม่ระบุเวลา)",
+      "notes": "ขยายกำหนดสมัครและส่งผลงานจาก 18 ธ.ค. 2569 เป็น 8 ม.ค. 2570; เวลาไม่ระบุ. ส่งลิงก์วิดีโอไม่เกิน 5 นาที; รอบตัดสินนำเสนอไม่เกิน 10 นาทีและตอบคำถาม 5 นาที. สิ่งประดิษฐ์ด้านยาวสุดไม่เกิน 2 เมตร และแนบคำอธิบายผลงานโดยสังเขป ฟอร์มอ่านได้แต่ไม่ได้ทดสอบส่ง; ไม่ยืนยันค่าธรรมเนียมสำหรับรุ่นก่อนอุดมศึกษา"
+    },
+    {
+      "name": "การประกวดโครงงานระดับก่อนอุดมศึกษา (EnTech Day 2027)",
+      "source": "https://enapp.ubu.ac.th/App/entech2027/index_project.php",
+      "registrationDeadline": "2027-01-08 (ไม่ระบุเวลา)",
+      "notes": "ขยายกำหนดสมัครและส่งผลงานจาก 18 ธ.ค. 2569 เป็น 8 ม.ค. 2570; เวลาไม่ระบุ. ส่งลิงก์วิดีโอไม่เกิน 5 นาที; รอบตัดสินนำเสนอไม่เกิน 10 นาทีและตอบคำถาม 5 นาที. ฟอร์มอ่านได้แต่ไม่ได้ทดสอบส่ง; ไม่ยืนยันค่าธรรมเนียมสำหรับรุ่นก่อนอุดมศึกษา"
+    },
+    {
+      "name": "GMD Infographic Contest 2027",
+      "source": "https://www.camphub.in.th/mc-academic-contest-2027/",
+      "registrationDeadline": "2027-02-08 (ไม่ระบุเวลา)",
+      "notes": "ข้อมูลจากประกาศที่ผู้จัดส่ง CampHUB; วันปิดในหน้า listing ตรงวันแข่งขัน ไม่ระบุเวลา; ลิงก์สมัครแบบ QR อ่านไม่ได้ จึงควรตรวจวันปิดจริงกับผู้จัดก่อนสมัคร"
+    },
+    {
+      "name": "Lean Startup Challenge (MC Academic Contests 2027)",
+      "source": "https://www.camphub.in.th/mc-academic-contest-2027/",
+      "registrationDeadline": "2027-02-08 (ไม่ระบุเวลา)",
+      "notes": "ข้อมูลจากประกาศที่ผู้จัดส่ง CampHUB; วันปิดในหน้า listing ตรงวันแข่งขัน ไม่ระบุเวลา; ลิงก์สมัครแบบ QR อ่านไม่ได้ จึงควรตรวจวันปิดจริงกับผู้จัดก่อนสมัคร"
+    },
+    {
+      "name": "From Local to เลอค่า (MC Academic Contests 2027)",
+      "source": "https://www.camphub.in.th/mc-academic-contest-2027/",
+      "registrationDeadline": "2027-02-08 (ไม่ระบุเวลา)",
+      "notes": "ข้อมูลจากประกาศที่ผู้จัดส่ง CampHUB; วันปิดในหน้า listing ตรงวันแข่งขัน ไม่ระบุเวลา; ลิงก์สมัครแบบ QR อ่านไม่ได้ จึงควรตรวจวันปิดจริงกับผู้จัดก่อนสมัคร"
+    }
+  ],
+  "updated": [
+    {
+      "name": "AHS Innovation Pitching",
+      "source": "https://med.tu.ac.th/studentaffairs_th/?p=14615",
+      "change": "ปิดตามวันสุดท้าย 25 ธ.ค. 2569; วันที่ 26 ตรวจพบประกาศเดิมและไม่พบขยายเวลา"
+    },
+    {
+      "name": "American Computer Science League (ACSL) 2026–27: ช่องทางไทย",
+      "source": "https://www.phiconnections.org/competitions/acsl",
+      "change": "ปิดตามวันสุดท้าย 25 ธ.ค. 2569; วันที่ 26 ตรวจพบประกาศเดิมและไม่พบขยายเวลา"
+    },
+    {
+      "name": "ค่ายนักรัฐศาสตร์รุ่นเยาว์ (YPSC) ครั้งที่ 20",
+      "source": "https://www.camphub.in.th/ypsc-20/",
+      "change": "ปิดตามวันสุดท้าย 25 ธ.ค. 2569; วันที่ 26 ตรวจพบประกาศเดิมและไม่พบขยายเวลา"
+    },
+    {
+      "name": "ME CAMP ครั้งที่ 9",
+      "source": "https://www.instagram.com/p/DhM0Bgdyo-I/",
+      "change": "ยืนยันโพสต์ IG ผู้จัดว่าเปิด 21 ธ.ค., รับ ปวช./เทียบเท่าเพิ่มเติม และผลคัดเลือก 1 ก.พ."
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "AI Smart Solve Challenge – NPRU",
+      "source": "https://openhouse.npru.ac.th/contest/detail/pkW6DupS8HRkTfdR",
+      "finding": "เต็ม 10/10; ไม่พบในชุด researched/curated จึงไม่สร้างรายการเปิดรับ"
+    },
+    {
+      "name": "Digital Innovation Challenge 2026 – TNI",
+      "source": "https://www.camphub.in.th/tni-digital-innovation-challenge-2026/",
+      "finding": "แจ้งปิดก่อนกำหนด; ไม่เพิ่มเป็นรายการเปิดรับ"
+    },
+    {
+      "name": "Singburi Green Hackathon 2026",
+      "source": "https://www.camphub.in.th/singburi-green-hackathon-2026-2/",
+      "finding": "ยังไม่เลยวันที่ปิด 26 ธ.ค. ตามวันไทย; ไม่เปลี่ยนสถานะ"
+    },
+    {
+      "name": "Youth Generative AI Challenge 2027",
+      "source": "https://openhouse.npru.ac.th/assets/contest/1797172747_d2591513471c37911223.pdf",
+      "finding": "กติกายืนยันระดับชั้น ครูควบคุม รูปแบบการสอบและรางวัล; ข้อมูลจำนวนและระยะสอบขัดกันตาม notes"
+    }
+  ]
+}
