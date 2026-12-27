@@ -1,0 +1,110 @@
+{
+  "date": "2026-12-27",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 5 รายการที่เปิดรับและ 2 watch จาก Instagram; ปิด 1 รายการ; ปรับรางวัลและเงื่อนไข Cosmo",
+  "coverage": {
+    "focus": "Sunday international/regional; KMUTT/KMITL engineering; official IG profiles and feed",
+    "rotation": [
+      "KMUTT Engineering",
+      "KMUTT Computer",
+      "KMITL",
+      "KMITL Engineering"
+    ],
+    "limitations": "คำค้นกลุ่มมหาวิทยาลัยยังไม่พบประกาศมัธยมใหม่ที่ยืนยันได้; IG พบ PSU Minecraft สำหรับนักศึกษาและปิดแล้ว จึงไม่ลง; VETVA และ TUBCC ยังไม่ยืนยันสมัคร; ฟอร์ม H4C/LSP อ่านไม่ได้; งาน AI นานาชาติบางงานระบุเฉพาะวันส่งผลงาน จึงไม่สร้างวันปิดสมัครเอง"
+  },
+  "added": [
+    {
+      "name": "H4C Season 6 (มนุษยศาสตร์สู่ชุมชน)",
+      "source": "https://www.camphub.in.th/h4c-season-6/",
+      "registrationDeadline": "2027-01-31",
+      "state": "open",
+      "notes": "ประกาศจากผู้จัดที่ส่ง CampHUB ระบุปิด 31 ม.ค. ไม่ระบุเวลา; ลิงก์รายละเอียด CMU เปิดอ่านไม่ได้ จึงไม่ยืนยันวันรอบคัดเลือกหรือที่ว่าง"
+    },
+    {
+      "name": "LSP x BAS SWU High School Macro Business Simulation 2027",
+      "source": "https://www.camphub.in.th/lsp-bas-swu-high-school-macro-business-simulation-2027/",
+      "registrationDeadline": "2027-01-27",
+      "state": "open",
+      "notes": "ประกาศผู้จัดบน CampHUB ระบุรับถึง 27 ม.ค. แต่เนื้อความให้สมัครก่อนวันที่ 27; เวลาปิดไม่ยืนยัน ควรส่งก่อน 27 ม.ค. ฟอร์มเปิดอ่านไม่ได้; 50 ทีมตาม listing; ปวช./ปวส. ปรากฏในตัวกรองแต่ไม่ยืนยันในกติกาหลัก"
+    },
+    {
+      "name": "FrostByte 2027",
+      "source": "https://frost-byte.devpost.com/",
+      "registrationDeadline": "Unknown",
+      "state": "open",
+      "notes": "วันปิดสมัครแยกไม่ระบุ; สมัคร Devpost และฟอร์มผู้จัด เข้าร่วม Discord; เขียนโค้ดใหม่ในช่วงแข่ง ใช้ AI ได้แต่เปิดเผยเครื่องมือและชุดข้อมูล ห้ามใช้ข้อมูลผู้ป่วยจริง ไม่ใช่คำแนะนำแพทย์; ส่งผลงาน 17 ม.ค. 14:45 ไทย"
+    },
+    {
+      "name": "Students in AI Build Challenge 2027",
+      "source": "https://students-in-ai-build-challenge.devpost.com/",
+      "registrationDeadline": "Unknown",
+      "state": "open",
+      "notes": "วันปิดสมัครแยกไม่ระบุ; ต้องเริ่มงานในช่วงแข่ง ใช้โค้ดเก่าของตนเองได้หากเปิดเผย; เดโมไม่เกิน 3 นาที ลิงก์โปรเจกต์ คำอธิบายไม่เกิน 400 คำ ทดสอบกับคนจริงอย่างน้อย 3 คนและคุ้มครองข้อมูลส่วนตัว; เปิดเผยการใช้ AI"
+    },
+    {
+      "name": "United Hacks V8",
+      "source": "https://unitedhacks.hackunited.org/",
+      "registrationDeadline": "Unknown",
+      "state": "open",
+      "notes": "วันที่ปิดสมัครแยกไม่ระบุ; ต้องลงทะเบียน Devpost + Discord และเขียนโค้ดใหม่ระหว่างแข่ง; ส่ง GitHub repo เดโมและคำอธิบาย; กติกา Devpost จำกัด students แม้เว็บไซต์ทั่วไปบอกเปิดกว้างกว่า; เวลาต้นทาง EST"
+    },
+    {
+      "name": "VETVA Hackathon",
+      "source": "https://www.instagram.com/p/DhVC99CIENR/",
+      "registrationDeadline": "Unknown",
+      "state": "watch",
+      "notes": "พบจากฟีด IG 26 ธ.ค. และตรวจโปรไฟล์ซ้ำ 27 ธ.ค.; CSR ไม่จำเป็นต้องลงแข่ง Hackathon; ยังไม่พบประกาศช่วงสมัครรอบแข่ง ห้ามตีความลิงก์ใน bio ว่าเป็นฟอร์มแข่งขัน"
+    },
+    {
+      "name": "Triam Udom Business Club Case Competition 2027",
+      "source": "https://www.instagram.com/p/DhVJ46hkrEl/",
+      "registrationDeadline": "Unknown",
+      "state": "watch",
+      "notes": "โพสต์เปิดตัว 24 ธ.ค. ที่อ่านจากฟีด 26 ธ.ค. และตรวจซ้ำ 27 ธ.ค. ระบุให้ติดตาม ยังไม่พบวันสมัครหรือรอบแข่งขัน"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Cosmo Hacks 2026",
+      "source": "https://cosmohacks.devpost.com/",
+      "change": "เงินสดรวม US$1,700 จากหน้าผู้จัด อัปเดตเงื่อนไข Discord, division/country และผลงานใหม่"
+    },
+    {
+      "name": "Singburi Green Hackathon 2026",
+      "source": "https://www.camphub.in.th/singburi-green-hackathon-2026-2/",
+      "change": "ปิดตามกำหนด 26 ธ.ค. ไม่พบขยายเวลา"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "VETVA Hackathon",
+      "source": "https://www.instagram.com/vetva.hackathon/",
+      "finding": "ล่าสุด 25 ธ.ค. โปรโมตเสื้อ, 24 ธ.ค. CSR; ไม่มีวันรับสมัครแข่งขันที่ยืนยัน"
+    },
+    {
+      "name": "TUBCC",
+      "source": "https://www.instagram.com/triambusiness.case/",
+      "finding": "ล่าสุด 24 ธ.ค. เปิดตัวงานสำหรับมัธยม; ยังไม่เปิดรับตามหลักฐานที่อ่านได้"
+    },
+    {
+      "name": "PSU Minecraft Build Battle Challenge 2569",
+      "source": "https://www.instagram.com/p/DgxmN2LTo_J/",
+      "finding": "นักศึกษา ม.อ. หาดใหญ่เท่านั้น และปิดรับ 17 ธ.ค.; ไม่เพิ่ม"
+    },
+    {
+      "name": "Mahidol x Harvard Hackathon 2027",
+      "source": "https://pt.mahidol.ac.th/thai/pr/intranet_news/intra04122026/",
+      "finding": "อายุ 18–88 ปี ไม่ใช่กลุ่มเป้าหมายมัธยมในรอบนี้"
+    },
+    {
+      "name": "Thailand Computer Festival ครั้งที่ 3",
+      "source": "https://dekport.com/competition/tcf-2027-kids-computer-competition",
+      "finding": "เบาะแสระดับประถม ป.3–6 ไม่เหมาะกับกลุ่มเป้าหมาย"
+    },
+    {
+      "name": "IoTE Camp #03",
+      "source": "https://www.camphub.in.th/iote-camp-03/",
+      "finding": "ม.6 หรือเทียบเท่าและปิด 20 ธ.ค. ไม่เพิ่ม"
+    }
+  ]
+}
