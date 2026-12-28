@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-28",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 4 งานแข่งขัน; ปิด 1 รายการ; แก้ Zero Robotics, YAI และเพิ่มรายละเอียด Science Film Festival",
+  "coverage": {
+    "focus": "Monday computer, AI, data, cybersecurity; KMITL Telecom/Mahidol/Mahidol Engineering/TU; IG feed and official organizer announcements",
+    "rotation": [
+      "KMITL Telecom",
+      "Mahidol",
+      "Mahidol Engineering",
+      "TU"
+    ],
+    "limitations": "ผลค้น Engineering/AI กลุ่มมหาวิทยาลัยส่วนใหญ่เป็นกิจกรรมปีเก่า/รายการที่มีแล้ว; พบประกาศใหม่จากฟีด IG CU OPEN HOUSE แต่เป็น open house ไม่ใช่ค่ายหรือแข่งขันจึงเก็บเป็นเบาะแสในรายงาน ไม่เพิ่มแถว; CCC/JCCO ไม่ได้ทดสอบการสมัคร; ฟอร์ม PEd-ESC อ่านไม่ได้"
+  },
+  "added": [
+    {
+      "name": "Daily Econ Competition 2027",
+      "source": "https://www.camphub.in.th/daily-econ-competition/",
+      "registrationDeadline": "2027-01-06",
+      "notes": "ผู้จัดส่งรายละเอียดผ่าน CampHUB; ฟอร์มของคณะเศรษฐศาสตร์อ่านได้ ยืนยัน 1–3 คน ไม่ได้ส่ง; ปิดสมัคร 6 ม.ค. ไม่ระบุเวลา; คลิป 3–4 นาที ภาษาไทยเป็นหลัก; 10 ทีมผ่านรอบแรก; workshop ออนไซต์ 50 ที่นั่งและออนไลน์"
+    },
+    {
+      "name": "PEd-ESC: Phetchaburi Rajabhat University Education English Speech Contest",
+      "source": "https://www.camphub.in.th/ped-esc/",
+      "registrationDeadline": "2026-12-30",
+      "notes": "ประกาศผู้จัดบน CampHUB ระบุปิด 30 ธ.ค. ไม่ระบุเวลา; ฟอร์มอ่านไม่ได้ ไม่ยืนยันโจทย์หรือรูปแบบรอบออนไลน์/ออนไซต์ละเอียด"
+    },
+    {
+      "name": "Canadian Chemistry Contest (CCC) 2027: ช่องทางประเทศไทย",
+      "source": "https://ccc-jcco-thailand.com/ccc",
+      "registrationDeadline": "2026-12-30",
+      "notes": "ยืนยันวันสอบและสิทธิ์ทุนผ่านเว็บไซต์ตัวแทนไทย; วันปิด 30 ธ.ค. จากประกาศผู้จัดบน CampHUB ไม่ระบุเวลา; ไม่ได้ทดสอบสมัคร; เป็นช่องทางสอบไทย ไม่ใช่การยืนยันสิทธิ์ไป IChO"
+    },
+    {
+      "name": "Junior Canadian Chemistry Olympiad (JCCO) 2027: ช่องทางประเทศไทย",
+      "source": "https://ccc-jcco-thailand.com/jcco",
+      "registrationDeadline": "Unknown",
+      "notes": "เว็บไซต์ตัวแทนไทยระบุสมัครได้แล้ว; ยังไม่ยืนยันวันปิด ค่าสมัคร และการนับระดับชั้นในช่วงเปลี่ยนปีการศึกษา"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Zero Robotics High School Tournament 2027",
+      "source": "https://zerorobotics.mit.edu/announcements/88/",
+      "change": "แก้กำหนดปิดที่ขยายเป็น 31 ธ.ค. 11:59 ไทย; ระบุข้อขัดแย้งจำนวนสมาชิก FAQ และที่ปรึกษา"
+    },
+    {
+      "name": "YAI Singapore Youth AI Hackathon 2026–27",
+      "source": "https://yai.sg/demo-weekend/",
+      "change": "แก้ Demo Weekend เป็น 30–31 ม.ค. และยืนยันทางเลือกนำเสนอออนไลน์สำหรับ finalist ต่างประเทศ; วันสมัครและส่งงานเดิม"
+    },
+    {
+      "name": "National Science & Technology Game-based Engineering Competition 2026 (NGCth2026)",
+      "source": "https://www.camphub.in.th/national-science-technology-game-based-engineering-competition-2026/",
+      "change": "ปิดตามประกาศผู้จัด 25 ธ.ค.; วันปิดรับแยกไม่ระบุเวลา"
+    },
+    {
+      "name": "ประกวดคลิป AI เพื่ออนาคตที่ยั่งยืน (Science Film Festival 2026)",
+      "source": "https://sciencefilm.ipst.ac.th/contest",
+      "change": "ตรวจซ้ำวันปิด 30 ธ.ค. และเพิ่มข้อกำหนดผลงาน/หลักฐานการใช้ AI"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "CU OPEN HOUSE 2027",
+      "source": "https://www.instagram.com/p/Dhc_I4xn78_/",
+      "finding": "ประกาศผู้จัด 27 ธ.ค. ว่าจัด 27–28 มี.ค. 2570 ที่จุฬาฯ; Coming Soon ยังไม่พบวันสมัคร; ไม่จัดประเภทเป็นค่าย/แข่งขัน"
+    },
+    {
+      "name": "EnTech Day 2027",
+      "source": "https://enapp.ubu.ac.th/App/entech2027/index_project.php",
+      "finding": "ก่อนอุดมศึกษายังเปิดถึง 8 ม.ค. ตามประกาศขยายเดิม"
+    },
+    {
+      "name": "HackOut! 2027",
+      "source": "https://hackout-branchout.devpost.com/rules",
+      "finding": "สมัครปิด 1 ม.ค. 12:00 ไทย; ส่ง 1 ก.พ. 11:59 ไทย; 2–4 คน กติกาเดิม"
+    },
+    {
+      "name": "OEC Hackathon Season 3",
+      "source": "https://www.camphub.in.th/oec-hackathon-season-3/",
+      "finding": "7 ม.ค. 18:00 ไทย; ข้อความกติกา 4–5 คนรวมครูหนึ่ง ยืนยันข้อมูลเดิม"
+    },
+    {
+      "name": "Young Business IT 2026: LogiNext",
+      "source": "https://www.camphub.in.th/young-business-it-2026-loginext/",
+      "finding": "ปิดรับสมัคร 30 พ.ย. ไม่เพิ่มรายการเปิดแม้ aggregator แสดง 31 ธ.ค. ซึ่งเป็นวันส่งผลงาน"
+    },
+    {
+      "name": "ค่ายรามาปณิธาน 30",
+      "source": "https://www.instagram.com/p/DhCIgd9iEYJ/",
+      "finding": "repost ไม่ใช่ผู้จัดระบุปิด 19 ธ.ค.; ไม่ลงรายการเปิด"
+    }
+  ]
+}
