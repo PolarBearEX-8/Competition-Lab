@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 5 กิจกรรมเปิดรับและ 1 งานติดตาม; แยกรอบ CSR จาก VETVA Hackathon",
+  "coverage": {
+    "focus": "Tuesday Robotics, Electrical, Embedded; TU Engineering, SIIT, KMUTNB, KMUTNB Engineering; Instagram feed and organizer profiles",
+    "rotation": [
+      "TU Engineering",
+      "SIIT",
+      "KMUTNB",
+      "KMUTNB Engineering"
+    ],
+    "limitations": "ไม่พบงานใหม่ที่ยืนยันจาก TU/SIIT; ฟอร์ม RSU, TGGS, IAAI และ Nonghin ไม่สามารถยืนยันที่นั่งได้; ไม่ส่งฟอร์ม; CiRA ใช้ประกาศ Facebook ที่อ่านจริง 28 ธ.ค. ซึ่งใหม่กว่าข้อมูล CampHUB"
+  },
+  "added": [
+    {
+      "name": "GTC CiRA CORE CAMP #6",
+      "source": "https://www.facebook.com/CiRACORECAMP/posts/pfbid02xuFV9ttjmmWxG6S7LWEJS253T6qnCayzQQ5UPFdimHkfT4jg7TtEQ5gNhAXfB3Cgl",
+      "registrationDeadline": "2026-12-31 23:59 ICT",
+      "notes": "ประกาศ Facebook ผู้จัดที่ตรวจจริง 28 ธ.ค. ขยายรับถึง 31 ธ.ค. 23:59; ผล 2 ม.ค. 09:00 และยืนยัน/โอนภายใน 4 ม.ค. ออนไซต์ 17 ม.ค.; CampHUB ยังเป็นข้อมูลเดิม ใช้สำหรับคุณสมบัติและค่าใช้จ่าย; ไม่ได้ทดสอบฟอร์ม"
+    },
+    {
+      "name": "ม.รังสิต ชวน Gen Z เปิดโลกโดรน อบรมพร้อมทดลองบินจริง",
+      "source": "https://www.camphub.in.th/rsu-drone-training-2027/",
+      "registrationDeadline": "2027-01-13",
+      "notes": "ประกาศผู้จัดบน CampHUB รับถึง 13 ม.ค. หรือจนเต็ม ไม่ระบุเวลาปิด; ฟอร์มอ่านไม่ได้ ไม่ยืนยันจำนวนที่นั่งเหลือหรือเงื่อนไขเข้าครบสองวัน"
+    },
+    {
+      "name": "ค่ายเตรียมศึกษาต่อ หลักสูตรวิศวกรรมการบินและนักบินพาณิชย์ ครั้งที่ 6",
+      "source": "https://iaai.kmitl.ac.th/camp2570-6/",
+      "registrationDeadline": "2027-01-20",
+      "notes": "วันปิด 20 ม.ค. หรือเต็มจากประกาศผู้จัดบน CampHUB; ไม่ระบุเวลาปิด; ฟอร์มและที่นั่งยังไม่ยืนยัน"
+    },
+    {
+      "name": "Electronics Workshop 2027: Night Light",
+      "source": "https://tggs.kmutnb.ac.th/electronics-workshop-2027",
+      "registrationDeadline": "Unknown",
+      "notes": "ผู้จัดประกาศเปิดรับแล้ว ไม่ระบุวันปิด; Google Form ต้องล็อกอินและแนบหลักฐานชำระภายในวันเดียวกัน ไม่ยืนยันที่นั่ง"
+    },
+    {
+      "name": "VETVA Hackathon: CSR Phase – Wheelchair for Pets",
+      "source": "https://www.instagram.com/p/Dhfqhu_gcW4/",
+      "registrationDeadline": "2027-01-12 23:59 ICT",
+      "notes": "ประกาศ IG 28 ธ.ค. รับ 28 ธ.ค.–12 ม.ค. 23:59; ประกาศผล 16 ม.ค.; สมัครผ่าน QR หรือ bio; แยกกับรอบ Hackathon และไม่ต้องลงแข่ง; จำนวนและลิงก์ฟอร์มตรงยังไม่ยืนยัน"
+    },
+    {
+      "name": "Nonghin–Loei Robotics Grand Championship 2027",
+      "source": "https://robotics.mwebzy.com/",
+      "registrationDeadline": "Unknown",
+      "notes": "อ่านประกาศและหนังสือเชิญ 8 ธ.ค. 2569 แต่ฟอร์มอ่านไม่ได้และยังไม่ทราบช่วงรับสมัครหรือค่าธรรมเนียม ใช้ watch จนกว่าจะยืนยันวันและสถานะ"
+    }
+  ],
+  "updated": [
+    {
+      "name": "VETVA Hackathon",
+      "source": "https://www.instagram.com/p/Dhfqhu_gcW4/",
+      "change": "ยืนยันแยกรอบ CSR และรอบ Hackathon; คง watch ของรอบแข่งขัน"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "TUBCC 2027",
+      "source": "https://www.instagram.com/triambusiness.case/",
+      "finding": "โพสต์ล่าสุดยัง 24 ธ.ค. ไม่พบวันรับสมัคร คง watch"
+    },
+    {
+      "name": "PEd-ESC",
+      "source": "https://www.camphub.in.th/ped-esc/",
+      "finding": "ปิด 30 ธ.ค. วันเดิม เวลาไม่ยืนยัน"
+    },
+    {
+      "name": "MIT Zero Robotics",
+      "source": "https://zerorobotics.mit.edu/announcements/88/",
+      "finding": "ปิด 31 ธ.ค. 11:59 ไทย ยืนยันเดิม"
+    },
+    {
+      "name": "หล่อ(ว์)เกียร์ INTANIA ครั้งที่ 13",
+      "source": "https://www.instagram.com/p/Dhg2iPrEgiT/",
+      "finding": "พบโพสต์ CampHUB ในฟีด ระบุปิด 16 ม.ค. จัด 25–31 มี.ค. ม.อ. แต่ลิงก์ต้นทางเปิดไม่ได้ จึงเก็บเป็นเบาะแส"
+    },
+    {
+      "name": "MC Academic Contest",
+      "source": "https://www.camphub.in.th/mc-academic-contest-2027/",
+      "finding": "สามรายการมีในระบบแล้ว ไม่ซ้ำ"
+    }
+  ]
+}
