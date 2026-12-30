@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 1 ค่ายเปิดรับ + 1 ค่ายกำลังเปิด และปิด 2 รายการเดิม",
+  "coverage": {
+    "focus": "Wednesday Mechanical, Civil, Industrial, Materials; KKU/CMU; IG feed, organizer profile",
+    "rotation": [
+      "KKU",
+      "KKU Engineering",
+      "CMU",
+      "CMU Engineering"
+    ],
+    "limitations": "ไม่พบงานมัธยมปลายใหม่จาก KKU/CMU ในชุดค้น; สามเสนนิทรรศน์รับเฉพาะระดับประถม; หน้า LGI register อ่านไม่ได้จาก web search; CSCAMP Coming Soon; ไม่ทดสอบฟอร์ม"
+  },
+  "added": [
+    {
+      "name": "CS CAMP ครั้งที่ 19 (KMITL)",
+      "source": "https://www.instagram.com/p/Dhhe7rAxP71/",
+      "registrationDeadline": "2027-01-24",
+      "notes": "ประกาศ IG 28 ธ.ค. ระบุรับสมัคร 1–24 ม.ค. จึงยังไม่เปิด ณ 30 ธ.ค. เวลาเปิด/ปิดไม่ระบุ; เว็บไซต์ขึ้น Coming Soon. ประกาศผล 21 ก.พ.; ยืนยัน 22–26 ก.พ.; ประกาศสิทธิ์ 3 มี.ค.; ค่าใช้จ่ายและจำนวนรับยังไม่ยืนยัน"
+    },
+    {
+      "name": "ค่ายหล่อ(ว์)เกียร์ INTANIA ครั้งที่ 13",
+      "source": "https://www.instagram.com/p/DhiBxrzEcC_/",
+      "registrationDeadline": "2027-01-16",
+      "notes": "IG ผู้จัด 29 ธ.ค. ระบุปิด 16 ม.ค. แทนข้อมูล 10 ม.ค. ที่ CampHUB; ไม่ระบุเวลาปิด. ค่าธรรมเนียม ผล 28 ม.ค. และยืนยัน 28 ม.ค.–1 ก.พ. อ้างประกาศเดิม https://www.camphub.in.th/intania-13/; ยังไม่ยืนยันการเปิดหน้าฟอร์ม/ที่นั่ง"
+    }
+  ],
+  "closed": [
+    {
+      "name": "MedQuiz SUT 2027",
+      "source": "https://www.camphub.in.th/medquiz-sut-2027/",
+      "finding": "ประกาศผู้จัดบน CampHUB ปิดรับ 13 ธ.ค.; ไม่มีหลักฐานขยาย"
+    },
+    {
+      "name": "Comcamp ครั้งที่ 25 มหาวิทยาลัยแม่โจ้",
+      "source": "https://comcamp.csmju.com/",
+      "finding": "วันปิด 19 ธ.ค. 23:59 ยืนยันจากเว็บผู้จัด; ผ่านกำหนด"
+    }
+  ],
+  "rechecked": [
+    {
+      "name": "Zero Robotics High School Tournament 2027",
+      "source": "https://zerorobotics.mit.edu/announcements/88/",
+      "finding": "ยังปิด 31 ธ.ค. 11:59 ICT; ประกาศหลักและ FAQ ขัดเรื่องขั้นต่ำ ตามแถวเดิม; รอบชิงเข้าชมออนไลน์ได้"
+    },
+    {
+      "name": "สามเสนนิทรรศน์ 2027",
+      "source": "https://one.samsenwit.ac.th/competition/",
+      "finding": "รายการที่เปิดรับเป็นระดับประถม ไม่เพิ่ม"
+    },
+    {
+      "name": "CPE CTF Highschool Edition 2027",
+      "source": "https://cpe.eng.cmu.ac.th/content-thaiview.php?view_id=CTF2027",
+      "finding": "กำหนด 8 ม.ค. หรือเต็มเดิม; ไม่ยืนยันที่นั่ง"
+    }
+  ]
+}
