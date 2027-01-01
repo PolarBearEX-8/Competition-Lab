@@ -1,0 +1,247 @@
+{
+  "date": "2027-01-01",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 3 รายการ (2 watch); CS CAMP เปิดรับและเติมรายละเอียด; ปิด 3 รายการ",
+  "coverage": {
+    "focus": "Friday Science, Medicine, Health, Research; engineering; official IG and feed",
+    "rotation": [
+      "CMKL",
+      "RSU Academic",
+      "Burapha",
+      "Walailak"
+    ],
+    "limitations": "ไม่พบงานใหม่มัธยมที่ตรวจยืนยันได้จากกลุ่มหมุนเวียนในผลค้น; Geo Explosive ปิด 17 พ.ย.; YSEP ไม่ยืนยันคุณสมบัติมัธยม; GENIUS รอบไทยต้นทางอ่านไม่ได้; Jane Street ฟอร์มส่งงานส่งทางอีเมล; CiRA โพสต์แก้ไขอ่านซ้ำผ่าน search ไม่ได้; ไม่ส่งฟอร์ม"
+  },
+  "searchQueries": [
+    "site:cmkl.ac.th hackathon 2027 high school Thailand January",
+    "site:vichakan.rsu.ac.th 2570 แข่งขัน มัธยม สมัคร",
+    "site:buu.ac.th OR site:wu.ac.th 2570 แข่งขัน วิทยาศาสตร์ มัธยม มกราคม สมัคร",
+    "site:camphub.in.th มกราคม 2570 แข่งขัน วิทยาศาสตร์ วิศวกรรม มัธยม สมัคร",
+    "GENIUS Olympiad Thailand 2027 สมัคร มัธยม กำหนดการ 2570",
+    "site:camphub.in.th 2570 มกราคม ค่าย วิทยาศาสตร์ มหาวิทยาลัย รับสมัคร ล่าสุด"
+  ],
+  "added": [
+    {
+      "name": "Protocol Emulator ASIC Competition",
+      "status": "watch",
+      "source": "https://blog.janestreet.com/protocol-emulator-asic-competition/ https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/",
+      "notes": "การแข่งขันขั้นสูง; 18 ม.ค. 23:59 AoE = 19 ม.ค. 18:59 ไทย; ฟอร์มที่เปิดอ่านเป็นรับข่าว ไม่ใช่ฟอร์มส่งผลงาน (ผู้จัดส่งทางอีเมล); ยังไม่ยืนยันสิทธิ์อายุ ค่าสมัคร และฟอร์มส่งงาน จึง watch; ใช้ AI ได้เมื่อเปิดเผย"
+    },
+    {
+      "name": "GENIUS Olympiad Thailand 2027 (ThGO-2027)",
+      "status": "watch",
+      "source": "https://thestatestimes.com/post/2026123007 https://www.instagram.com/p/DhiLaT4Ovbg/",
+      "notes": "พบจากฟีด IG ผู้รวบรวม; ข่าว 30 ธ.ค. อ้างประชาสัมพันธ์สมาคม แต่เว็บไซต์ผู้จัดยังอ่านไม่ได้ จึง watch ไม่ถือว่าเปิดรับ; แยกจาก GENIUS Olympiad 2027 รอบต่างประเทศ"
+    },
+    {
+      "name": "Road to MUSS: ค่ายวิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "status": "open",
+      "source": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "notes": "ประกาศผู้จัดบน CampHUB รับถึง 1 ม.ค. 2570 ไม่ระบุเวลา; ไม่ยืนยันที่นั่งปัจจุบันหรือการส่งฟอร์ม"
+    }
+  ],
+  "updated": [
+    {
+      "name": "CS CAMP ครั้งที่ 19 (KMITL)",
+      "source": "https://cscamp.net/ https://www.instagram.com/cscamp.kmitl/p/DhmjZ8_I1Pz/",
+      "notes": "หน้าเว็บผู้จัดเปิดรับจริง 1 ม.ค. 2570; ปิด 24 ม.ค. ไม่ระบุเวลา; ฟรี 100 คน ต้องเข้าทั้งออนไลน์และออนไซต์ มีที่พัก; เตรียม ปพ.7 และ ปพ.1 ระดับมัธยมปลาย เซ็นสำเนาถูกต้อง ตาม IG ผู้จัด; ผล 21 ก.พ. ยืนยัน 22–26 ก.พ. (ประกาศเดิม); รายชื่อยืนยัน 3 มี.ค.; ไม่ส่งฟอร์ม"
+    }
+  ],
+  "closed": [
+    {
+      "name": "Zero Robotics High School Tournament 2027",
+      "source": "https://zerorobotics.mit.edu/announcements/88/",
+      "notes": "ประกาศ MIT 14 ธ.ค. ขยายจาก 16 เป็น 30 ธ.ค. 23:59 EST = 31 ธ.ค. 11:59 เวลาไทย; แนะนำเตรียม 4 นักเรียนพร้อมผู้ใหญ่ที่ปรึกษา; FAQ ระบุที่ปรึกษาไม่จำเป็นต้องสังกัดโรงเรียน; รอบชิง MIT เข้าชมออนไลน์ได้ ไม่บังคับเดินทาง; ไม่ยืนยันค่าธรรมเนียม/การส่งฟอร์ม; ตรวจประกาศ MIT อีกครั้ง 1 ม.ค. 2570: พ้นกำหนดแล้ว"
+    },
+    {
+      "name": "GTC CiRA CORE CAMP #6",
+      "source": "https://www.camphub.in.th/gtc-cira-core-camp-6/ https://www.facebook.com/CiRACORECAMP/posts/pfbid02xuFV9ttjmmWxG6S7LWEJS253T6qnCayzQQ5UPFdimHkfT4jg7TtEQ5gNhAXfB3Cgl",
+      "notes": "ประกาศ Facebook ผู้จัดที่ตรวจจริง 28 ธ.ค. ขยายรับถึง 31 ธ.ค. 23:59; ผล 2 ม.ค. 09:00 และยืนยัน/โอนภายใน 4 ม.ค. ออนไซต์ 17 ม.ค.; CampHUB ยังเป็นข้อมูลเดิม ใช้สำหรับคุณสมบัติและค่าใช้จ่าย; ไม่ได้ทดสอบฟอร์ม; พ้นกำหนดที่ยืนยัน 28 ธ.ค. แล้ว; CampHUB แสดงปิด 1 ม.ค. แต่เป็นกำหนดเดิม; ไม่สามารถอ่านโพสต์ล่าสุดซ้ำผ่าน web search จึงคงวันที่ checked เดิมและกำหนดแก้ไขเดิม"
+    },
+    {
+      "name": "ประกวดงานเขียนสร้างสรรค์เพื่อสังคม 2569",
+      "source": "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+      "notes": "ปิดสมัครและส่งผลงาน 31 ธ.ค. 2569 ไม่ระบุเวลา; พ้นวันปิดแล้ว; ประกาศผล 31 ม.ค. 2570; ห้าม AI สร้างผลงาน"
+    }
+  ],
+  "unchangedChecks": [
+    {
+      "name": "World of Data",
+      "source": "https://www.worldofdata.camp/",
+      "notes": "ยืนยันปิด 2 ม.ค. 23:59 ไทย"
+    },
+    {
+      "name": "HackOut!",
+      "source": "https://hackout-branchout.devpost.com/rules",
+      "notes": "ปิดสมัคร 1 ม.ค. 12:00 ไทย; ยังไม่ถึงกำหนด ณ เวลาตรวจ"
+    }
+  ],
+  "updates": [
+    {
+      "name": "CS CAMP ครั้งที่ 19 (KMITL)",
+      "organizer": "ภาควิชาวิทยาการคอมพิวเตอร์ คณะวิทยาศาสตร์ สจล.",
+      "type": "Camp",
+      "scope": "domestic",
+      "fields": "Computer Science, Programming, Java, AI",
+      "open": "2027-01-01",
+      "close": "2027-01-24",
+      "registrationState": "open",
+      "gradeLevel": "ม.4–5 ปีการศึกษา 2569",
+      "description": "ฝึกอัลกอริทึม Java การแก้โจทย์ และ AI ผ่านกิจกรรมกลุ่ม",
+      "eligible": "นักเรียน ม.4–5 ปีการศึกษา 2569; ประกาศไม่รับ ม.6, อาชีวะ, กศน., สอวน., สายภาษา, GED",
+      "eventDate": "ออนไลน์ 8–9 เม.ย.; ออนไซต์ 23–25 เม.ย. 2570",
+      "location": "ออนไลน์ และ คณะวิทยาศาสตร์ สจล. (ค้างคืน)",
+      "team": "รายบุคคล; รับ 100 คน",
+      "cost": "ฟรี",
+      "prize": "Unknown",
+      "applyLink": "https://cscamp.net/register",
+      "officialWebsite": "https://cscamp.net/",
+      "discoverySource": "https://cscamp.net/ https://www.instagram.com/cscamp.kmitl/p/DhmjZ8_I1Pz/",
+      "checked": "2027-01-01",
+      "instagram": "https://www.instagram.com/cscamp.kmitl/",
+      "notes": "หน้าเว็บผู้จัดเปิดรับจริง 1 ม.ค. 2570; ปิด 24 ม.ค. ไม่ระบุเวลา; ฟรี 100 คน ต้องเข้าทั้งออนไลน์และออนไซต์ มีที่พัก; เตรียม ปพ.7 และ ปพ.1 ระดับมัธยมปลาย เซ็นสำเนาถูกต้อง ตาม IG ผู้จัด; ผล 21 ก.พ. ยืนยัน 22–26 ก.พ. (ประกาศเดิม); รายชื่อยืนยัน 3 มี.ค.; ไม่ส่งฟอร์ม"
+    },
+    {
+      "name": "Zero Robotics High School Tournament 2027",
+      "organizer": "MIT Media Lab Space Enabled",
+      "type": "Competition",
+      "scope": "international",
+      "fields": "Robotics, Coding, Space",
+      "open": "Unknown",
+      "close": "2026-12-31 11:59 ICT",
+      "registrationState": "closed",
+      "gradeLevel": "นักเรียนมัธยมปลายทั่วโลก",
+      "description": "เขียนโปรแกรมควบคุมหุ่นยนต์จำลองสำหรับโจทย์อวกาศ",
+      "eligible": "นักเรียนมัธยมปลายทั่วโลก",
+      "eventDate": "11 ม.ค.–12 ก.พ.; รอบสุดท้าย 19 ก.พ. 2570",
+      "location": "เข้าร่วมผ่านแพลตฟอร์ม Zero Robotics",
+      "team": "ประกาศหลักอย่างน้อย 4 นักเรียน; FAQ ระบุขั้นต่ำ 3 นักเรียนและผู้ใหญ่ที่ปรึกษา 1 คน (ขัดกัน)",
+      "cost": "Unknown",
+      "prize": "Unknown",
+      "applyLink": "https://zerorobotics.mit.edu/forms/5/public",
+      "officialWebsite": "https://zerorobotics.mit.edu/tournaments/46/info/322/0/",
+      "discoverySource": "https://zerorobotics.mit.edu/announcements/88/",
+      "checked": "2027-01-01",
+      "closeAt": "2026-12-31T11:59:00+07:00",
+      "notes": "ประกาศ MIT 14 ธ.ค. ขยายจาก 16 เป็น 30 ธ.ค. 23:59 EST = 31 ธ.ค. 11:59 เวลาไทย; แนะนำเตรียม 4 นักเรียนพร้อมผู้ใหญ่ที่ปรึกษา; FAQ ระบุที่ปรึกษาไม่จำเป็นต้องสังกัดโรงเรียน; รอบชิง MIT เข้าชมออนไลน์ได้ ไม่บังคับเดินทาง; ไม่ยืนยันค่าธรรมเนียม/การส่งฟอร์ม; ตรวจประกาศ MIT อีกครั้ง 1 ม.ค. 2570: พ้นกำหนดแล้ว"
+    },
+    {
+      "name": "GTC CiRA CORE CAMP #6",
+      "organizer": "Global Technology Club, KMITL",
+      "type": "Camp",
+      "scope": "domestic",
+      "fields": "AI, Robotics, Programming",
+      "open": "2026-12-10",
+      "close": "2026-12-31 23:59 ICT",
+      "registrationState": "closed",
+      "gradeLevel": "ม.4–6 หรือเทียบเท่า ปีการศึกษา 2569",
+      "description": "เรียนรู้ CiRA CORE และสร้าง Mini Project ด้าน AI",
+      "eligible": "ม.4–6 หรือเทียบเท่า หลักสูตรแกนกลางหรือนานาชาติ",
+      "eventDate": "17 ม.ค. 2570; ออนไลน์ 9 ม.ค. (ไม่บังคับ)",
+      "location": "สถาบันเทคโนโลยีพระจอมเกล้าเจ้าคุณทหารลาดกระบัง",
+      "team": "รายบุคคล; รับประมาณ 100 คน",
+      "cost": "456 บาท หลังผ่านคัดเลือก",
+      "prize": "เกียรติบัตร",
+      "applyLink": "https://forms.gle/s2RZK7he2r5VsCDS9",
+      "officialWebsite": "https://www.facebook.com/CiRACORECAMP/posts/pfbid02xuFV9ttjmmWxG6S7LWEJS253T6qnCayzQQ5UPFdimHkfT4jg7TtEQ5gNhAXfB3Cgl",
+      "discoverySource": "https://www.camphub.in.th/gtc-cira-core-camp-6/ https://www.facebook.com/CiRACORECAMP/posts/pfbid02xuFV9ttjmmWxG6S7LWEJS253T6qnCayzQQ5UPFdimHkfT4jg7TtEQ5gNhAXfB3Cgl",
+      "checked": "2026-12-28",
+      "notes": "ประกาศ Facebook ผู้จัดที่ตรวจจริง 28 ธ.ค. ขยายรับถึง 31 ธ.ค. 23:59; ผล 2 ม.ค. 09:00 และยืนยัน/โอนภายใน 4 ม.ค. ออนไซต์ 17 ม.ค.; CampHUB ยังเป็นข้อมูลเดิม ใช้สำหรับคุณสมบัติและค่าใช้จ่าย; ไม่ได้ทดสอบฟอร์ม; พ้นกำหนดที่ยืนยัน 28 ธ.ค. แล้ว; CampHUB แสดงปิด 1 ม.ค. แต่เป็นกำหนดเดิม; ไม่สามารถอ่านโพสต์ล่าสุดซ้ำผ่าน web search จึงคงวันที่ checked เดิมและกำหนดแก้ไขเดิม",
+      "closeAt": "2026-12-31T23:59:00+07:00"
+    },
+    {
+      "name": "ประกวดงานเขียนสร้างสรรค์เพื่อสังคม 2569",
+      "organizer": "เครือข่ายสร้างสรรค์เพื่อสังคม (CSN)",
+      "type": "Competition",
+      "scope": "domestic",
+      "fields": "Thai, Writing, Society",
+      "open": "Unknown",
+      "close": "2026-12-31",
+      "registrationState": "closed",
+      "gradeLevel": "นักเรียนมัธยมต้นและมัธยมปลาย",
+      "description": "ประกวดกาพย์ยานี 11 หรือเรียงความหัวข้อการสร้างสังคมที่อยากเห็น",
+      "eligible": "นักเรียนมัธยมต้นและมัธยมปลาย",
+      "eventDate": "Unknown",
+      "location": "ออนไลน์",
+      "team": "เดี่ยว",
+      "cost": "ฟรี",
+      "prize": "Unknown",
+      "applyLink": "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+      "officialWebsite": "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+      "discoverySource": "https://www.camphub.in.th/csn-creative-writing-contest-2569/",
+      "checked": "2027-01-01",
+      "notes": "ปิดสมัครและส่งผลงาน 31 ธ.ค. 2569 ไม่ระบุเวลา; พ้นวันปิดแล้ว; ประกาศผล 31 ม.ค. 2570; ห้าม AI สร้างผลงาน",
+      "closeAt": "2026-12-31T23:59:59+07:00"
+    },
+    {
+      "open": "Unknown",
+      "gradeLevel": "นักเรียน/นักศึกษาและบุคคลทำงาน; อายุขั้นต่ำ Unknown",
+      "eligible": "ผู้จัดระบุ students and professionals; อายุขั้นต่ำและสิทธิ์เฉพาะประเทศยังไม่ยืนยัน",
+      "eventDate": "ส่งผลงาน 19 ม.ค. 18:59 ไทย; คาดประกาศผลต้น ก.พ.; ผลิต มี.ค. ตามกำหนดโรงงาน",
+      "location": "ส่งผลงานออนไลน์; ผู้จัดระบุส่งบอร์ดทั่วโลก",
+      "team": "เดี่ยวหรือทีม ไม่จำกัดขนาด; 1 ผลงานต่อทีม",
+      "cost": "Unknown",
+      "prize": "สนับสนุนการผลิตชิปจริงและบอร์ดให้ผลงานที่เลือกประมาณ 4 ผลงาน",
+      "checked": "2027-01-01",
+      "name": "Protocol Emulator ASIC Competition",
+      "organizer": "Jane Street × Tiny Tapeout",
+      "type": "Competition",
+      "scope": "international",
+      "fields": "Electrical, Computer Engineering, ASIC, RTL",
+      "close": "2027-01-19 18:59 ICT (ส่งผลงาน)",
+      "closeAt": "2027-01-19T18:59:00+07:00",
+      "registrationState": "watch",
+      "description": "ออกแบบชิปโปรแกรมซ้ำได้สำหรับสื่อสารโปรโตคอล พร้อม RTL, tests, GDS/precheck และ toolchain",
+      "applyLink": "https://docs.google.com/forms/d/e/1FAIpQLSeF7fq756MegxZRQxotBwUJYZx-cL9MrGjxV0z4uD_J0sADxQ/viewform",
+      "officialWebsite": "https://blog.janestreet.com/protocol-emulator-asic-competition/",
+      "discoverySource": "https://blog.janestreet.com/protocol-emulator-asic-competition/ https://tinytapeout.com/competitions/jane-street-tt-protocol-emulator/",
+      "notes": "การแข่งขันขั้นสูง; 18 ม.ค. 23:59 AoE = 19 ม.ค. 18:59 ไทย; ฟอร์มที่เปิดอ่านเป็นรับข่าว ไม่ใช่ฟอร์มส่งผลงาน (ผู้จัดส่งทางอีเมล); ยังไม่ยืนยันสิทธิ์อายุ ค่าสมัคร และฟอร์มส่งงาน จึง watch; ใช้ AI ได้เมื่อเปิดเผย"
+    },
+    {
+      "open": "2027-01-11",
+      "gradeLevel": "ม.2–6 / Grades 8–12 อายุ 13–18 ปี (ข่าวประชาสัมพันธ์)",
+      "eligible": "รายงานข่าวระบุนักเรียนทุกสัญชาติที่เรียนในโรงเรียนประเทศไทย อายุ 13–18; รอประกาศผู้จัด",
+      "eventDate": "รอบไทยออนไลน์ 27–28 ก.พ. 2570 ตามข่าว",
+      "location": "ออนไลน์ (รอบไทย); รอบนานาชาติสหรัฐฯ หากได้รับคัดเลือก",
+      "team": "ไม่เกิน 3 คนต่อผลงานตามข่าว",
+      "cost": "ข่าวระบุ 2,500 บาท/โครงงานถึง 31 ม.ค.; ปกติ 3,000 บาท ยังไม่ยืนยันกับผู้จัด",
+      "prize": "ข่าวระบุเกียรติบัตรระดับรางวัลและโอกาสคัดเลือกไปนานาชาติ; ทุนบางส่วนไม่รับประกัน",
+      "checked": "2027-01-01",
+      "name": "GENIUS Olympiad Thailand 2027 (ThGO-2027)",
+      "organizer": "สมาคมวิทยาศาสตร์แห่งประเทศไทยในพระบรมราชูปถัมภ์",
+      "type": "Competition",
+      "scope": "domestic",
+      "fields": "Science, AI, Research",
+      "close": "2027-02-07 (สมัครและส่งผลงาน)",
+      "registrationState": "watch",
+      "description": "รอบคัดเลือกประเทศไทยสำหรับโครงงานวิทยาศาสตร์และ AI",
+      "applyLink": "https://www.thgo.scisoc.or.th/",
+      "officialWebsite": "https://www.thgo.scisoc.or.th/",
+      "discoverySource": "https://thestatestimes.com/post/2026123007 https://www.instagram.com/p/DhiLaT4Ovbg/",
+      "notes": "พบจากฟีด IG ผู้รวบรวม; ข่าว 30 ธ.ค. อ้างประชาสัมพันธ์สมาคม แต่เว็บไซต์ผู้จัดยังอ่านไม่ได้ จึง watch ไม่ถือว่าเปิดรับ; แยกจาก GENIUS Olympiad 2027 รอบต่างประเทศ"
+    },
+    {
+      "open": "Unknown",
+      "gradeLevel": "ม.4–6 ปีการศึกษา 2569",
+      "eligible": "นักเรียนมัธยมปลาย ปีการศึกษา 2569",
+      "eventDate": "6–7 ก.พ. 2570 (ค้างคืน)",
+      "location": "วิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "team": "รายบุคคล; ประกาศรอบพิเศษเหลือ 25 ที่นั่ง ณ วันประกาศ",
+      "cost": "1,000 บาทตอนสมัคร; ไม่คืนเงินหลังชำระ",
+      "prize": "เกียรติบัตร",
+      "checked": "2027-01-01",
+      "name": "Road to MUSS: ค่ายวิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "organizer": "วิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "type": "Camp",
+      "scope": "domestic",
+      "fields": "Sports Science, Health",
+      "close": "2027-01-01",
+      "registrationState": "open",
+      "description": "ค่ายแนะแนววิทยาศาสตร์และเทคโนโลยีการกีฬา รอบพิเศษ",
+      "applyLink": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "officialWebsite": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "discoverySource": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "notes": "ประกาศผู้จัดบน CampHUB รับถึง 1 ม.ค. 2570 ไม่ระบุเวลา; ไม่ยืนยันที่นั่งปัจจุบันหรือการส่งฟอร์ม"
+    }
+  ]
+}
