@@ -1,0 +1,220 @@
+{
+  "date": "2027-01-02",
+  "timezone": "Asia/Bangkok",
+  "summary": "เพิ่ม 3 รายการ; แก้ Robotics Challenge และ HackOut; ปิด 1 รายการ",
+  "coverage": {
+    "focus": "Saturday Business/Startup/Game/Design; engineering and public IG",
+    "rotation": [
+      "Phayao",
+      "NSTDA",
+      "NECTEC",
+      "NIA"
+    ],
+    "limitations": "ไม่พบประกาศมัธยมที่ยืนยันใหม่จากแหล่งหมุนเวียนในชุดคำค้น; IG TUBCC โพสต์อธิบาย case competition ยังไม่ประกาศวัน; Google AI Mini Hackathon พบโปสเตอร์จากผู้รวบรวม ไม่ยืนยันผู้จัด/ฟอร์มหลัก จึงไม่เพิ่ม; Spot the AI Mistake จำกัด 18+; Rookie Hack 4 Health ฟอร์มย่อยังอ่านไม่ได้; ไม่ทดสอบส่งฟอร์ม"
+  },
+  "searchQueries": [
+    "site:up.ac.th 2570 แข่งขัน มัธยม สมัคร นวัตกรรม มกราคม",
+    "site:nstda.or.th OR site:nectec.or.th 2570 รับสมัคร แข่งขัน นักเรียน มกราคม",
+    "site:nia.or.th 2570 เยาวชน นวัตกรรม สมัคร แข่งขัน มกราคม",
+    "site:camphub.in.th มกราคม 2570 hackathon เกม ธุรกิจ นักเรียน สมัคร",
+    "Economics in Everyday Life คลิป 2570 6 มกราคม ประกวด นักเรียน มหาวิทยาลัย",
+    "site:camphub.in.th มกราคม 2570 ประกวด startup เกม มัธยม 6 มกราคม"
+  ],
+  "added": [
+    {
+      "name": "MSME X Squid Academy Esports Business Camp 2027",
+      "source": "https://www.camphub.in.th/msme-squid-academy-esports-business-camp-2027/",
+      "status": "open",
+      "notes": "รับจนกว่าจะเต็ม ไม่ระบุวัน/เวลาปิด; ฟอร์มเปิดอ่านไม่ได้; ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "Coding For High School (KKU)",
+      "source": "https://www.camphub.in.th/coding-for-high-school/",
+      "status": "open",
+      "notes": "ประกาศผู้จัด 2 ม.ค.; รับจนเต็ม ไม่ระบุ deadline; ลิงก์สมัครเปิดอ่านไม่ได้ ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "name": "UBS The 1st International Business Simulation Competition 2027",
+      "source": "https://www.camphub.in.th/ubs-international-business-simulation-competition-2027/ https://docs.google.com/forms/d/e/1FAIpQLSerurDmsb8EQQ6rm1it8tDNoXk80VLHFk8uLAvERWMqPgeo8Q/viewform",
+      "status": "open",
+      "notes": "ฟอร์มผู้จัดยืนยันวันที่และ 3 คน/ทีม; หัว CampHUB ระบุ ม.6 แต่เนื้อหาระบุทุกระดับมัธยม; ยังไม่ยืนยันระดับชั้นเฉพาะราย; ปิด 31 ม.ค. ไม่ระบุเวลา; ไม่ได้ส่งฟอร์ม"
+    }
+  ],
+  "updated": [
+    {
+      "name": "Robotics Challenge 2027: The World Made of Wonders",
+      "source": "https://technopark.kmutnb.ac.th/iwra/th https://technopark.kmutnb.ac.th/iwra/th/register",
+      "notes": "แก้วันปิดจาก 30 เป็น 15 ม.ค. ตามกำหนดการผู้จัดที่ตรวจ 2 ม.ค.; เวลาเปิด/ปิดไม่ระบุ; ยังไม่ยืนยันที่ว่าง; workshop ออนไลน์ 6 ก.พ. ไม่ระบุเวลา/ข้อบังคับ/ย้อนหลัง; ฟอร์มขณะตรวจต้องเข้าสู่ระบบ จึงไม่ทดสอบสมัคร"
+    },
+    {
+      "name": "HackOut! 2027: Technology for Good",
+      "source": "https://hackout-branchout.devpost.com/rules",
+      "notes": "กติกาผู้จัดขยายปิดสมัครถึง 2 ม.ค. 23:59 EST = 3 ม.ค. 11:59 ไทย; ยังปิดส่ง 1 ก.พ. 11:59 ไทย. ทุกคนต้องลงทะเบียน Devpost และ BranchOut!; ผู้เยาว์ต้องมีผู้ปกครองยินยอม; ทำผลงานในช่วงแข่ง. ไม่ส่งฟอร์ม"
+    }
+  ],
+  "closed": [
+    {
+      "name": "Road to MUSS: ค่ายวิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "source": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "notes": "พ้นกำหนดปิด 1 ม.ค. 2570 (ไม่ระบุเวลา) ตามประกาศผู้จัดบน CampHUB; ไม่พบขยายเวลา; ไม่ยืนยันการส่งฟอร์ม"
+    }
+  ],
+  "unchangedChecks": [
+    {
+      "name": "TUBCC 2027",
+      "source": "https://www.instagram.com/p/Dhpx4s7n82m/",
+      "notes": "โพสต์แนะนำ Case Competition ยังไม่เปิดฟอร์ม"
+    },
+    {
+      "name": "Google AI Workshop & Mini Hackathon",
+      "source": "https://www.instagram.com/p/DhpktP_pfLV/",
+      "notes": "เบาะแส IG ผู้รวบรวม ระบุ 9 ม.ค. 13–16 ออนไลน์ ฟรี ปิด 8 ม.ค. 23:59; ต้นทางผู้จัดไม่ยืนยัน จึงไม่สร้างแถว"
+    },
+    {
+      "name": "Daily Econ",
+      "source": "https://www.camphub.in.th/daily-econ-competition/",
+      "notes": "ตรงแถวเดิม"
+    }
+  ],
+  "updates": [
+    {
+      "open": "2026-11-01",
+      "location": "ชั้น 4 อาคาร 99 อุทยานเทคโนโลยี มจพ.",
+      "cost": "1,500 บาท/คน หรือ 4,500 บาท/ทีม รวมชุดอุปกรณ์ อบรม อาหารกลางวัน เกียรติบัตร",
+      "team": "ทีมละ 3 คน; เดี่ยวให้ผู้จัดจับคู่ได้; 60 ที่นั่งรวม",
+      "prize": "เงินรางวัลรวม 30,000 บาท",
+      "registrationState": "open",
+      "discoverySource": "https://technopark.kmutnb.ac.th/iwra/th https://technopark.kmutnb.ac.th/iwra/th/register",
+      "applyLink": "https://technopark.kmutnb.ac.th/iwra/th/register",
+      "checked": "2027-01-02",
+      "name": "Robotics Challenge 2027: The World Made of Wonders",
+      "organizer": "อุทยานเทคโนโลยี มจพ. / ภาควิชาวิศวกรรมหุ่นยนต์และระบบอัตโนมัติ มจพ.",
+      "type": "Engineering Competition",
+      "fields": "Robotics, Engineering, Automation",
+      "close": "2027-01-15",
+      "gradeLevel": "ม.4–ม.6 / ปวช.1–3",
+      "description": "เวิร์กช็อปและการแข่งขันหุ่นยนต์สองตัวทำภารกิจร่วมกัน",
+      "eligible": "ม.4–ม.6 หรือ ปวช.1–3 ทั่วประเทศ ต้องมีบัตรนักเรียนหรือหนังสือรับรอง",
+      "eventDate": "อบรมออนไลน์ 6 ก.พ.; แข่ง 16 ก.พ. 2570 08:00–16:30 ICT",
+      "officialWebsite": "https://technopark.kmutnb.ac.th/iwra/th",
+      "notes": "แก้วันปิดจาก 30 เป็น 15 ม.ค. ตามกำหนดการผู้จัดที่ตรวจ 2 ม.ค.; เวลาเปิด/ปิดไม่ระบุ; ยังไม่ยืนยันที่ว่าง; workshop ออนไลน์ 6 ก.พ. ไม่ระบุเวลา/ข้อบังคับ/ย้อนหลัง; ฟอร์มขณะตรวจต้องเข้าสู่ระบบ จึงไม่ทดสอบสมัคร",
+      "scope": "domestic"
+    },
+    {
+      "name": "HackOut! 2027: Technology for Good",
+      "organizer": "BranchOut! Veritas Education Leaders",
+      "type": "Hackathon",
+      "scope": "international",
+      "fields": "Biomedical, Sustainability, Software",
+      "open": "2026-11-01",
+      "close": "2027-01-03 11:59 ICT",
+      "closeAt": "2027-01-03T11:59:00+07:00",
+      "registrationState": "open",
+      "gradeLevel": "อายุ 13–18 ปี และ Grade 9–12 หรือเทียบเท่า",
+      "description": "ทำต้นแบบซอฟต์แวร์แก้โจทย์จริง เช่น ชีวการแพทย์หรือความยั่งยืน",
+      "eligible": "นักเรียนอายุ 13–18 ปี Grade 9–12 รวม homeschool; เปิดหลายประเทศตามกติกา ผู้เยาว์ต้องมีผู้ปกครองยินยอม",
+      "eventDate": "เริ่มทำ 1 ม.ค. 2570 เวลา 12:00 น.; ส่งผลงานไม่เกิน 1 ก.พ. 2570 เวลา 11:59 น. ไทย",
+      "location": "ออนไลน์",
+      "team": "2–4 คน",
+      "cost": "ฟรี",
+      "prize": "เงินรางวัลรวม US$3,000",
+      "applyLink": "https://hackout-branchout.devpost.com/",
+      "officialWebsite": "https://hackout-branchout.devpost.com/rules",
+      "discoverySource": "https://hackout-branchout.devpost.com/rules",
+      "notes": "กติกาผู้จัดขยายปิดสมัครถึง 2 ม.ค. 23:59 EST = 3 ม.ค. 11:59 ไทย; ยังปิดส่ง 1 ก.พ. 11:59 ไทย. ทุกคนต้องลงทะเบียน Devpost และ BranchOut!; ผู้เยาว์ต้องมีผู้ปกครองยินยอม; ทำผลงานในช่วงแข่ง. ไม่ส่งฟอร์ม",
+      "checked": "2027-01-02"
+    },
+    {
+      "open": "Unknown",
+      "gradeLevel": "ม.4–6 ปีการศึกษา 2569",
+      "eligible": "นักเรียนมัธยมปลาย ปีการศึกษา 2569",
+      "eventDate": "6–7 ก.พ. 2570 (ค้างคืน)",
+      "location": "วิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "team": "รายบุคคล; ประกาศรอบพิเศษเหลือ 25 ที่นั่ง ณ วันประกาศ",
+      "cost": "1,000 บาทตอนสมัคร; ไม่คืนเงินหลังชำระ",
+      "prize": "เกียรติบัตร",
+      "checked": "2027-01-02",
+      "name": "Road to MUSS: ค่ายวิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "organizer": "วิทยาลัยวิทยาศาสตร์และเทคโนโลยีการกีฬา มหาวิทยาลัยมหิดล",
+      "type": "Camp",
+      "scope": "domestic",
+      "fields": "Sports Science, Health",
+      "close": "2027-01-01",
+      "registrationState": "closed",
+      "description": "ค่ายแนะแนววิทยาศาสตร์และเทคโนโลยีการกีฬา รอบพิเศษ",
+      "applyLink": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "officialWebsite": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "discoverySource": "https://www.camphub.in.th/mahidol-sports-science-technology-camp-2027/",
+      "notes": "พ้นกำหนดปิด 1 ม.ค. 2570 (ไม่ระบุเวลา) ตามประกาศผู้จัดบน CampHUB; ไม่พบขยายเวลา; ไม่ยืนยันการส่งฟอร์ม"
+    },
+    {
+      "open": "Unknown",
+      "close": "Unknown",
+      "registrationState": "open",
+      "scope": "domestic",
+      "team": "รายบุคคล",
+      "checked": "2027-01-02",
+      "name": "MSME X Squid Academy Esports Business Camp 2027",
+      "organizer": "คณะบริหารธุรกิจ MSME Business School มหาวิทยาลัยอัสสัมชัญ",
+      "type": "Camp",
+      "fields": "Business, Game, Esports",
+      "gradeLevel": "มัธยมปลายและนักศึกษาปี 1",
+      "description": "เวิร์กชอปธุรกิจเบื้องหลังอุตสาหกรรมเกมและ Esports",
+      "eligible": "นักเรียนมัธยมปลายและนักศึกษาปี 1; หัวหน้า CampHUB ระบุปีการศึกษา 2570 ต่างจากวันจัด ม.ค. จึงควรยืนยันเกณฑ์ปีการศึกษา",
+      "eventDate": "30 ม.ค. 2570",
+      "location": "มหาวิทยาลัยอัสสัมชัญ",
+      "cost": "990 บาทตอนสมัคร รวมอาหารกลางวันและอาหารว่าง",
+      "prize": "ประกาศนียบัตรเมื่อเข้าร่วม",
+      "applyLink": "https://forms.gle/gTaz7BojtqmWpzkL7",
+      "officialWebsite": "https://www.camphub.in.th/msme-squid-academy-esports-business-camp-2027/",
+      "discoverySource": "https://www.camphub.in.th/msme-squid-academy-esports-business-camp-2027/",
+      "notes": "รับจนกว่าจะเต็ม ไม่ระบุวัน/เวลาปิด; ฟอร์มเปิดอ่านไม่ได้; ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "open": "Unknown",
+      "close": "Unknown",
+      "registrationState": "open",
+      "scope": "domestic",
+      "team": "รายบุคคล; 60 คนต่อรุ่น",
+      "checked": "2027-01-02",
+      "name": "Coding For High School (KKU)",
+      "organizer": "ศูนย์นวัตกรรมและบริการวิศวกรรม คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น",
+      "type": "Camp",
+      "fields": "Computer Engineering, Python, Programming",
+      "gradeLevel": "ม.4–6 ปีการศึกษา 2569",
+      "description": "อบรม Python พื้นฐาน ผังงาน ตัวแปร ควบคุมลำดับ โปรแกรม ฟังก์ชันและไลบรารีมาตรฐาน",
+      "eligible": "นักเรียนมัธยมปลาย",
+      "eventDate": "30–31 ม.ค. 2570 (ประกาศระบุ 3 รุ่น; วันรุ่นอื่นยังไม่ยืนยัน)",
+      "location": "ตึกเพียรวิจิตร คณะวิศวกรรมศาสตร์ มหาวิทยาลัยขอนแก่น",
+      "cost": "2,000 บาทตอนสมัคร; บุตรหลานบุคลากร/ศิษย์เก่า มข. 1,790 บาท",
+      "prize": "ใบประกาศอบรม",
+      "applyLink": "https://kku.world/pjgcn1",
+      "officialWebsite": "https://www.camphub.in.th/coding-for-high-school/",
+      "discoverySource": "https://www.camphub.in.th/coding-for-high-school/",
+      "notes": "ประกาศผู้จัด 2 ม.ค.; รับจนเต็ม ไม่ระบุ deadline; ลิงก์สมัครเปิดอ่านไม่ได้ ไม่ยืนยันที่ว่าง"
+    },
+    {
+      "open": "2026-11-01",
+      "close": "2027-01-31",
+      "registrationState": "open",
+      "scope": "international",
+      "team": "3 คนต่อทีมตามฟอร์ม; โรงเรียนส่งทีมได้ไม่จำกัด",
+      "checked": "2027-01-02",
+      "name": "UBS The 1st International Business Simulation Competition 2027",
+      "organizer": "คณะบริหารธุรกิจ มหาวิทยาลัยหอการค้าไทย",
+      "type": "Competition",
+      "fields": "Business, Simulation, Strategy",
+      "gradeLevel": "นักเรียนมัธยมศึกษาและนักศึกษามหาวิทยาลัย; รายละเอียด ม.6 ในหัว CampHUB ขัดกับเนื้อหา",
+      "description": "แข่งขันจำลองการบริหารธุรกิจผ่านซอฟต์แวร์ MBS",
+      "eligible": "ประกาศเนื้อหาระบุมัธยมทุกชั้นและนักศึกษาทั้งไทย/ต่างประเทศ; ฟอร์มยืนยันทีมโรงเรียน แต่หัว CampHUB ระบุ ม.6 จึงควรตรวจระดับชั้นกับผู้จัดก่อนเข้าร่วม",
+      "eventDate": "อบรมออนไลน์ 1, 3, 8, 10 ก.พ.; คัดออนไลน์ 15–21 ก.พ.; ผล 26 ก.พ.; รอบชิง 27 มี.ค. 2570",
+      "location": "ออนไลน์และมหาวิทยาลัยหอการค้าไทย",
+      "cost": "ฟรี",
+      "prize": "ชนะเลิศ 8,000 บาท รองฯ 5,000 / 3,000 บาท พร้อมโล่/เกียรติบัตร; ชมเชยตามประกาศ",
+      "applyLink": "https://docs.google.com/forms/d/e/1FAIpQLSerurDmsb8EQQ6rm1it8tDNoXk80VLHFk8uLAvERWMqPgeo8Q/viewform",
+      "officialWebsite": "https://www.camphub.in.th/ubs-international-business-simulation-competition-2027/",
+      "discoverySource": "https://www.camphub.in.th/ubs-international-business-simulation-competition-2027/ https://docs.google.com/forms/d/e/1FAIpQLSerurDmsb8EQQ6rm1it8tDNoXk80VLHFk8uLAvERWMqPgeo8Q/viewform",
+      "notes": "ฟอร์มผู้จัดยืนยันวันที่และ 3 คน/ทีม; หัว CampHUB ระบุ ม.6 แต่เนื้อหาระบุทุกระดับมัธยม; ยังไม่ยืนยันระดับชั้นเฉพาะราย; ปิด 31 ม.ค. ไม่ระบุเวลา; ไม่ได้ส่งฟอร์ม"
+    }
+  ]
+}
